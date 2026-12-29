@@ -1,19 +1,8 @@
 # VPet cho Ubuntu: hướng dẫn chi tiết
 
-Giới thiệu chung nằm ở [trang chính](https://github.com/HuyVo117/VPet-Ubuntu). Cần .NET SDK 10 để build, không cần .NET để chạy.
+Cách cài, cập nhật, gỡ và xử lý lỗi nằm ở [trang chính](https://github.com/HuyVo117/VPet-Ubuntu#cài-trên-ubuntu). Trang này nói kỹ hơn về từng plugin và mã nguồn.
 
-## Cài đặt
-
-```bash
-git clone https://github.com/HuyVo117/VPet-Ubuntu.git
-cd VPet-Ubuntu/ubuntu
-./build.sh          # cần .NET SDK 10, lần đầu tải thêm khoảng 1,1 GB tài nguyên
-./dist/install.sh   # cài hoặc cập nhật vào ~/.local/share/VPet
-```
-
-Mở bằng biểu tượng **VPet** trên Desktop hoặc trong danh sách ứng dụng. Bản lưu và cài đặt nằm cùng thư mục `~/.local/share/VPet`, cài lại không làm mất.
-
-Gỡ cài đặt: xóa `~/.local/share/VPet`, `~/.local/share/applications/vpet.desktop` và `vpet.desktop` trên Desktop. Việc này xóa cả bản lưu.
+VPet được cài vào `~/.local/share/VPet`, cùng chỗ với bản lưu và cài đặt. Cần .NET SDK 10 để build, không cần .NET để chạy.
 
 ## Plugin
 
