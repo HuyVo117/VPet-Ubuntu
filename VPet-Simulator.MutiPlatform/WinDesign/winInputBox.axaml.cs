@@ -19,7 +19,17 @@ public partial class winInputBox : VPetWindow
         Text.Text = text;
         Title = title;
         TextBoxInput.AcceptsReturn = AllowMutiLine;
+        if (AllowMutiLine)
+        {
+            TextBoxInput.Height = 100;
+            TextBoxInput.VerticalContentAlignment = Avalonia.Layout.VerticalAlignment.Top;
+        }
         TextBoxInput.Text = defaulttext;
+        Opened += (_, _) =>
+        {
+            TextBoxInput.Focus();
+            TextBoxInput.SelectAll();
+        };
 
         if (!TextCenter)
         {

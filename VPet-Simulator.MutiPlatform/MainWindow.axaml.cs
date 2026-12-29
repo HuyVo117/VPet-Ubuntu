@@ -116,6 +116,7 @@ public partial class MainWindow : Window
             Set.Resolution = basemw.Set.Resolution;
         }
 
+        GnomeEdge.Attach(this);
         Opened += Window_SourceInitialized;
     }
 

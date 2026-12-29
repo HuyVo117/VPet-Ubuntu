@@ -15,7 +15,7 @@
         
         <TextBlock x:Name="Text" Margin="20,5,20,5" VerticalAlignment="Top"
                 TextWrapping="Wrap" />
-        <TextBox x:Name="TextBoxInput" Grid.Row="1" Margin="20,0,20,10" VerticalAlignment="Top" FontSize="14" Theme="{DynamicResource StandardTextBoxStyle}"
+        <TextBox x:Name="TextBoxInput" MinWidth="280" Grid.Row="1" Margin="20,0,20,10" VerticalAlignment="Top" FontSize="14" Theme="{DynamicResource StandardTextBoxStyle}"
                 KeyDown="TextBoxInput_PreviewKeyDown" />
         <Button Grid.Row="2" x:Name="ButtonOK" Content="{ll:Str 确定}" HorizontalAlignment="Right" Margin="5,0,0,0"
                 VerticalAlignment="Bottom" Height="30" Width="75" Foreground="{DynamicResource DARKPrimaryText}"

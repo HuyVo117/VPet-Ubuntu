@@ -28,6 +28,7 @@ namespace VPet_Simulator.MutiPlatform
         public PetHelper(MainWindow mw)
         {
             InitializeComponent();
+            GnomeEdge.Attach(this);
             this.mw = mw;
             //set = mf.Set["pethelp"];
             x = mw.Set.PetHelpLeft * mw.Width;
