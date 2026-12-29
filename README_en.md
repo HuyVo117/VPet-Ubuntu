@@ -1,6 +1,8 @@
 # VPet.MultiPlatform
 
-[简体中文](./README.md) | English
+> This is the README of the original project. This repository is a Vietnamese edition for Ubuntu: see [README.md](./README.md).
+
+[简体中文](https://github.com/LorisYounger/VPet.MultiPlatform/blob/main/README.md) | English
 
 The cross-platform version of VPet Simulator (VPet), built with Avalonia for Windows, Linux, and macOS.
 

@@ -1,6 +1,6 @@
-# VPet cho Ubuntu
+# VPet cho Ubuntu: hướng dẫn chi tiết
 
-Bản đóng gói thú cưng ảo [VPet](https://github.com/LorisYounger/VPet) cho Ubuntu (GNOME, Wayland), kèm tiếng Việt và ba plugin mới. Cần .NET SDK 10 để build, không cần .NET để chạy.
+Giới thiệu chung nằm ở [trang chính](https://github.com/HuyVo117/VPet-Ubuntu). Cần .NET SDK 10 để build, không cần .NET để chạy.
 
 ## Cài đặt
 
@@ -60,7 +60,7 @@ Quyền riêng tư:
 ## Cấu trúc
 
 - `lang/vi`: bản dịch tiếng Việt, mỗi dòng có dạng `khóa tiếng Trung#bản dịch:|`.
-- `plugins`: mã nguồn ba plugin. Chat AI và Nhắc nhở dùng được cả trên bản Windows, nhưng giọng nói và nhạc chỉ có trên Linux.
+- `plugins`: mã nguồn ba plugin, mới chỉ thử trên Ubuntu.
 - `tests`: chạy bằng `dotnet run --project tests`.
 
 Phần còn lại của repo là [VPet.MultiPlatform](https://github.com/LorisYounger/VPet.MultiPlatform), có sửa:
