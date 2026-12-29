@@ -1,0 +1,43 @@
+聊天框等相关设置#Hộp trò chuyện và các cài đặt liên quan:|
+发送快捷键#Phím gửi:|
+按 Enter 发送#Nhấn Enter để gửi:|
+按 Shift+Enter 发送#Nhấn Shift+Enter để gửi:|
+暂无聊天API, 您可以通过订阅MOD添加#Chưa có API trò chuyện, bạn có thể thêm bằng cách đăng ký MOD.:|
+打开 {0} 设置#Mở cài đặt {0}:|
+恢复#Khôi phục:|
+Mod制作器#Trình tạo MOD:|
+当前移动区域：#Khu vực di chuyển hiện tại::|
+主屏幕#Màn hình chính:|
+重置为主屏#Đặt lại về màn hình chính:|
+设置桌宠只在主屏幕进行移动#Đặt cho VPET chỉ di chuyển trong màn hình chính:|
+设为当前屏幕#Đặt là màn hình hiện tại:|
+设置桌宠只在当前桌宠所在的屏幕范围进行移动#Đặt cho VPET chỉ di chuyển trong màn hình mà VPET đang ở.:|
+自定移动范围#Tùy chỉnh phạm vi di chuyển:|
+手动设置桌宠可移动范围#Tự đặt phạm vi di chuyển bạn thích:|
+work#Làm việc:|
+桌宠移动范围#Phạm vi di chuyển của VPET:|
+鼠标左键拖动范围\r调整边框调整大小#Kéo bằng chuột trái để dời phạm vi \r kéo viền để chỉnh kích thước:|
+设置当前范围为移动范围#Đặt phạm vi hiện tại làm phạm vi di chuyển:|
+未找到可播放动画, 已停止运行桌宠模块#Không tìm thấy hoạt ảnh nào phát được, thú cưng đã dừng chạy:|
+工作取消#Đã hủy công việc.:|
+{2}完成啦, 累计获得 {0:f2} 经验\n共计花费了{1}分钟#Hoàn thành {2}: nhận được {0:f2} kinh nghiệm\nTổng thời gian: {1} phút:|
+EXP#Kinh nghiệm:|
+检测到您开启了开机启动, 以下是开机启动相关提示信息: (仅显示一次)#Chúng tôi thấy bạn đã bật game tự khởi động, sau đây là vài lưu ý về việc này: (chỉ hiện một lần):|
+游戏开机启动的实现方式是创建快捷方式,不是注册表,更健康,所以游戏卸了也不知道\n如果游戏打不开,可以去这里手动删除游戏开机启动快捷方式:\n%appdata%\Microsoft\Windows\Start Menu\Programs\Startup\#Game tự khởi động bằng cách tạo lối tắt, không dùng registry, lành mạnh hơn, nên khi gỡ game nó cũng không hay biết\nNếu không mở được game, bạn có thể vào đây xóa lối tắt thủ công:\n%appdata%\Microsoft\Windows\Start Menu\Programs\Startup\:|
+关于卸载不掉的问题是因为开启了开机启动#Vấn đề khi gỡ cài đặt do bật tự khởi động:|
+该模组已损坏#Mô-đun này đã hỏng:|
+开机启动重要消息#Tin quan trọng về tự khởi động:|
+我已确认,并在卸载游戏前会关闭该功能#Tôi đã hiểu và sẽ tắt nó trước khi gỡ game:|
+没有需要提交的翻译的内容#Không có bản dịch nào cần gửi:|
+当宠物不开心的时候会自己给自己买礼物\r请注意,宠物可能会乱花钱,而且礼物一般都非常贵\r额外加收20%运送费用#Khi không vui, thú cưng sẽ tự mua quà cho mình\rLưu ý: thú cưng có thể tiêu tiền lung tung, mà quà thường rất đắt\rPhụ thu 20% phí giao hàng:|
+让宠物自己买礼物#Cho thú cưng tự mua quà:|
+按好感度#Theo độ thân thiết:|
+更好买老顾客大优惠!桌宠的食物钱我来出!\n更好买提示您:$1000以下的食物/药品等随便赊账\n(不包括大于1000经验值的食物或礼品)#BetterBuy ưu đãi lớn cho khách quen! Tiền ăn của thú cưng cứ để tôi lo!\nBetterBuy nhắc bạn: có thể mua chịu thức ăn/thuốc dưới $1000\n(không gồm món trên 1000 kinh nghiệm hoặc quà tặng):|
+隐藏窗口#Ẩn cửa sổ:|
+在任务切换器中隐藏窗口#Ẩn cửa sổ khỏi trình chuyển đổi tác vụ:|
+在Alt+Tab中隐藏#Ẩn khỏi Alt+Tab:|
+音频播放失败,已尝试自动切换到备用播放器. 如果问题持续,请检查是否已安装WindowsMediaPlayer#Phát âm thanh thất bại, đã thử tự chuyển sang trình phát dự phòng. Nếu vẫn lỗi, hãy kiểm tra xem Windows Media Player đã được cài chưa.:|
+音频错误#Lỗi âm thanh:|
+闲逛#Đứng chờ:|
+乱爬#Leo tường:|
+发呆#Ngẩn người:|

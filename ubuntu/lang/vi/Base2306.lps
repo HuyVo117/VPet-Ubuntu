@@ -1,0 +1,455 @@
+尝试加载游戏MOD#Đang thử tải MOD của game:|
+你知道吗? 鼠标右键可以打开菜单栏#Bạn có biết? Nhấp chuột phải để mở thanh menu:|
+如果你觉得目前功能太少,那就多挂会机. 宠物会自己动的#Nếu bạn thấy hiện tại còn ít tính năng thì cứ treo máy nhiều hơn. Thú cưng sẽ tự di chuyển:|
+你知道吗? 你可以在设置里面修改游戏的缩放比例#Bạn có biết? Bạn có thể chỉnh tỉ lệ thu phóng của game trong phần cài đặt:|
+想要宠物不乱动? 设置里可以设置智能移动或者关闭移动#Muốn thú cưng đứng yên? Có thể bật di chuyển thông minh hoặc tắt di chuyển trong cài đặt:|
+有建议/游玩反馈? 来 菜单-系统-反馈中心 反馈吧#Có góp ý hay phản hồi? Hãy vào Menu - Cài đặt - Trung tâm phản hồi nhé:|
+你现在乱点说话是说话系统的一部分,不过还没做,在做了在做了ing#Việc nhấp lung tung để thú cưng nói là một phần của hệ thống trò chuyện, nhưng chưa làm xong. Đang làm, đang làm đây:|
+你添加了虚拟主播模拟器和虚拟桌宠模拟器到愿望单了吗? 快去加吧#Bạn đã thêm VUP-Simulator và VPet-Simulator vào danh sách ước chưa? Thêm ngay đi nào:|
+这游戏开发这么慢,都怪画师太咕了#Game phát triển chậm thế này đều do họa sĩ trì hoãn cả đấy:|
+长按脑袋拖动桌宠到你喜欢的任意位置#Giữ chuột ở phần đầu để kéo thú cưng đến bất cứ đâu bạn thích:|
+欢迎加入 虚拟主播模拟器群 430081239#Dự án mã nguồn mở này nằm tại https://github.com/LorisYounger/VPet:|
+关注 {0} 谢谢喵#Cảm ơn bạn đã đăng ký {0}:|
+尝试加载动画和生成缓存#Đang thử tải hoạt ảnh và tạo bộ nhớ đệm:|
+正在加载CGPT#Đang tải CGPT:|
+设置#Cài đặt:|
+图形#Đồ họa:|
+快速切换#Nút chuyển nhanh:|
+置于顶层#Luôn ở trên cùng:|
+将桌宠置于顶层#Bật:|
+鼠标将会穿过桌宠到下方内容,不打扰操作\r该选项#Chuột sẽ xuyên qua thú cưng xuống nội dung bên dưới, không tương tác với cửa sổ chính:|
+鼠标穿透#Nhấp xuyên cửa sổ:|
+添加快速切换小标,切换顶层或穿透#Bật/tắt:|
+添加小标,快速切换顶层或穿透#Thêm nút để bật/tắt nhanh Luôn ở trên cùng và Nhấp xuyên:|
+更高缩放#Phóng to hơn:|
+支持更大缩放倍率#Hỗ trợ mức thu phóng lớn hơn:|
+解锁缩放限制#Tăng giới hạn thu phóng:|
+缩放等级#Mức thu phóng:|
+主题#Giao diện:|
+字体#Phông chữ:|
+启动位置#Vị trí khởi động:|
+退出位置#Vị trí lúc thoát:|
+游戏退出位置为下次桌宠启动出现的位置#Đặt thú cưng xuất hiện ở đúng vị trí lúc thoát lần trước:|
+X轴#Trục X:|
+Y轴#Trục Y:|
+当前位置#Hiện tại:|
+消息框#Hộp thoại:|
+将消息框置于外部#Đặt hộp thoại ra bên ngoài:|
+开机启动#Tự khởi động:|
+该游戏随着开机启动该程序\r如需卸载游戏\r请关闭该选项#Tự chạy game khi đăng nhập máy\rHãy tắt mục này trước khi gỡ cài đặt:|
+从Steam启动#Khởi động từ Steam:|
+从Steam启动该游戏, 统计时长不能停#Chạy game từ Steam. Trạng thái sẽ hiện là đang chơi:|
+宠物动画#Hoạt ảnh thú cưng:|
+动画描述动画描述动画描述动画描述动画描述#Mô tả hoạt ảnh Mô tả hoạt ảnh Mô tả hoạt ảnh Mô tả hoạt ảnh Mô tả hoạt ảnh:|
+加载的宠物动画,重启后生效#Hoạt ảnh thú cưng được tải, thay đổi có hiệu lực sau khi khởi động lại:|
+重启软件以应用更改#Khởi động lại game để áp dụng thay đổi:|
+系统#Cài đặt:|
+自动保存频率#Tần suất tự động lưu:|
+在指定时间后自动保存游戏数据#Tự động lưu dữ liệu game sau khoảng thời gian đã đặt:|
+关闭自动保存#Tắt tự động lưu:|
+每5分钟一次#Mỗi 5 phút:|
+每10分钟一次#Mỗi 10 phút:|
+每20分钟一次#Mỗi 20 phút:|
+每半小时一次#Mỗi nửa giờ:|
+每小时一次#Mỗi giờ:|
+从备份中还原#Khôi phục từ bản sao lưu:|
+虚拟桌宠模拟器在每次保存的时候都会备份上次储存的存档, 当原始存档丢失,受损或误操作时, 就可以还原他们#VPet-Simulator sao lưu tệp lưu trước đó mỗi lần lưu. Nếu tệp gốc bị mất hoặc hỏng, bạn có thể khôi phục tại đây:|
+备份数量#Số bản sao lưu:|
+加载存档#Tải bản lưu:|
+加载#Tải:|
+加载上次保存的存档#Tải bản lưu gần nhất:|
+聊天设置#Cài đặt trò chuyện:|
+使用ChatGPT进行聊天等相关设置#Dùng ChatGPT để trò chuyện và các cài đặt liên quan:|
+使用模式#Cách sử dụng:|
+相关功能#Tính năng liên quan:|
+使用从ChatGPT\r申请的的API#Dùng API tự đăng ký\rtừ ChatGPT:|
+需要去OpenAI官网申请#Cần đăng ký trên trang chính thức của OpenAI:|
+使用桌宠开发者\r提供的免费API#Dùng API miễn phí do\rnhà phát triển VPET cung cấp:|
+需遵循相关协议法律法规并有聊天字数限制#Phải tuân thủ thỏa thuận và pháp luật liên quan, có giới hạn số chữ trò chuyện:|
+初始化桌宠聊天程序#Khởi tạo chương trình trò chuyện VPET:|
+互动#Giao lưu:|
+互动设置#Cài đặt tương tác:|
+游戏互动相关设置#Các cài đặt liên quan đến tương tác trong game:|
+启用后桌宠会有状态变化,需要按时投喂等#Thú cưng sẽ thay đổi trạng thái và cần được cho ăn:|
+启用数据计算,桌宠会有状态变化,需要按时投喂等.\r如果嫌麻烦可以关掉#Bật tính toán dữ liệu: thú cưng sẽ thay đổi trạng thái, cần ăn đúng giờ, v.v.\rNếu thấy phiền thì có thể tắt:|
+当玩家在指定时间未对桌宠进行交互的时候,智能禁用移动功能\r将在下次交互时解除#Khi người chơi không tương tác với thú cưng trong khoảng thời gian đã đặt, tính năng di chuyển tự tắt\rvà bật lại ở lần tương tác tiếp theo:|
+当关闭数据计算时\r桌宠显示的状态#Trạng thái hiển thị khi\rtắt tính toán dữ liệu:|
+启用桌宠移动#Đã bật:|
+启用移动互动,桌宠会在屏幕上乱动,移动互动概率为普通互动的一半.\r如果嫌麻烦可以关掉#Bật di chuyển: thú cưng có thể đi lại trên màn hình. Xác suất bằng một nửa tương tác thường.\rNếu thấy phiền thì có thể tắt:|
+智能移动#Di chuyển thông minh:|
+智能移动判断时间间隔#Chu kỳ di chuyển thông minh:|
+30 秒#30 giây:|
+1 分钟#1 phút:|
+2 分钟#2 phút:|
+5 分钟#5 phút:|
+10 分钟#10 phút:|
+20 分钟#20 phút:|
+30 分钟#30 phút:|
+40 分钟#40 phút:|
+50 分钟#50 phút:|
+60 分钟#60 phút:|
+数据计算#Tính toán dữ liệu:|
+显示状态#Trạng thái hiển thị:|
+桌宠移动#Thú cưng di chuyển:|
+计算间隔#Khoảng cách tính toán:|
+数据计算和互动计算时间间隔,间隔越短需要互动的频率可能会增加.\r间隔越大越不容易打扰到当前工作#Thời gian giữa các lần tính dữ liệu và tương tác. Khoảng càng ngắn thì\rtương tác càng nhiều, khoảng càng dài thì tương tác càng ít:|
+互动周期#Chu kỳ tương tác:|
+每分钟计算#Tính dữ liệu :|
+次数值变化# mỗi phút:|
+大约#Chủ động tương tác :|
+分钟左右主动进行一次互动(走路发呆爬墙等)# mỗi phút:|
+互动周期决定在交互结束后大约经历多少计算间隔后再次进行自主行动#Quyết định cần bao nhiêu chu kỳ tính toán thì thú cưng mới tự hành động tiếp:|
+操作设置#Cài đặt thao tác:|
+游戏操作相关设置#Các cài đặt liên quan đến thao tác trong game:|
+长按间隔#Thời gian nhấn giữ:|
+桌宠名字#Tên thú cưng:|
+数据计算和互动计算时间间隔,间隔越短需要互动的频率可能会增加\r间隔越大越不容易打扰到当前工作#Khoảng thời gian giữa các lần tính dữ liệu và\rtương tác. Khoảng càng ngắn thì tương tác càng\rthường xuyên. Khoảng càng dài thì càng ít\rlàm phiền công việc của bạn:|
+{0:F2} 秒#{0:F2} giây:|
+自定#Thêm:|
+自定义链接#Liên kết tùy chỉnh:|
+在自定栏添加快捷方式/网页/快捷键, 可以便携启动想要的功能#Thêm phím tắt/trang web vào mục Thêm để mở nhanh chức năng bạn cần:|
+键盘快捷键编写方法请参考#Cách viết phím tắt, xem:|
+键盘快捷键 通用注解#Bảng ký hiệu phím tắt:|
+右键进行排序/删除等操作#Nhấp chuột phải để sắp xếp/xóa và thao tác khác:|
+添加新链接#Thêm liên kết mới:|
+保存设置#Lưu cài đặt:|
+诊断#Chẩn đoán:|
+诊断与反馈#Chẩn đoán & phản hồi:|
+选择要发送给 LBGame 的诊断数据,诊断数据用于保护和及时更新 虚拟桌宠模拟器, 解决问题并改进产品.#Gửi dữ liệu chẩn đoán cho LBGame để kịp thời cập nhật, sửa lỗi và cải thiện VPet-Simulator.:|
+无论选择哪个选项,游戏都可以安全正常地运行.#Dù bạn chọn mục nào, game vẫn chạy an toàn và bình thường.:|
+获取有关这些设置的更多信息#Tìm hiểu thêm về các cài đặt này:|
+发送诊断数据: 发送游戏存档, 包括饱腹,状态等各种游戏内\r数据. 可能会包括该游戏内存和CPU使用情况#Gửi dữ liệu chẩn đoán: gửi bản lưu game, gồm độ no, trạng thái và các dữ liệu khác\rtrong game. Có thể kèm mức dùng bộ nhớ và CPU của game:|
+不发送诊断数据: 适用于启用修改器,修改过游戏数据等不\r符合分析数据条件. 或不希望提供游戏数据的玩家#Không gửi dữ liệu chẩn đoán: dành cho người chơi đã sửa đổi game gốc\rhoặc không muốn cung cấp dữ liệu game.:|
+反馈频率#Tần suất phản hồi:|
+VOS 应寻求我反馈按以下频率#VOS nên thu thập phản hồi của tôi theo tần suất:|
+每 两百 周期一次#Mỗi 200 chu kỳ:|
+每 五百 周期一次#Mỗi 500 chu kỳ:|
+每 一千 周期一次#Mỗi 1000 chu kỳ:|
+每 两千 周期一次#Mỗi 2000 chu kỳ:|
+每 五千 周期一次#Mỗi 5000 chu kỳ:|
+每 一万 周期一次#Mỗi 10000 chu kỳ:|
+每 两万 周期一次#Mỗi 20000 chu kỳ:|
+MOD管理#Quản lý MOD:|
+模组作者: #Tác giả MOD: :|
+模组版本: #Phiên bản MOD: :|
+游戏版本: #Phiên bản game: :|
+MOD介绍#Giới thiệu MOD:|
+内容#Nội dung:|
+所在文件夹#Mở thư mục:|
+启用该模组#Bật:|
+停用该模组#Tắt:|
+更新至Steam#Cập nhật lên Steam:|
+创意工坊页面#Trang Workshop:|
+MOD设置#Cài đặt MOD:|
+启用代码插件#Bật plugin mã lệnh:|
+启用该模组的代码内容,不能保证系统安全性#Bật nội dung mã lệnh của mô-đun này, không đảm bảo an toàn cho hệ thống:|
+关于#Giới thiệu:|
+游戏策划#Thiết kế game:|
+UI&程序#Giao diện & lập trình:|
+动画绘制#Vẽ hoạt ảnh:|
+开源项目#Dự án mã nguồn mở:|
+项目页面#Trang dự án:|
+相关链接#Liên kết liên quan:|
+虚拟主播模拟器#VUP-Simulator:|
+相关群#Github:|
+用户名#Tên người dùng:|
+版本#Phiên bản:|
+激活#Kích hoạt:|
+制作组名单#Danh sách đội ngũ phát triển:|
+杨远洛里斯#YoungerLoris:|
+广大MOD作者#Tác giả MOD:|
+洛里斯杨远#LorisYounger:|
+Git贡献名单#Người đóng góp trên Github:|
+叶书天#Ye Shutian:|
+查看引用名单#Danh sách tham khảo:|
+访问Steam页面#Trang Steam:|
+访问Github页面#Trang Github:|
+由于游戏暂未开发完毕,该名单并非完整名单.将在正式版完成前修改#Do game chưa phát triển xong nên danh sách này chưa đầy đủ:|
+默认虚拟桌宠#Thú cưng mặc định:|
+vup#Thú cưng mặc định:|
+P猫#Mèo P:|
+虚拟主播模拟器默认人物形象#Nhân vật mặc định của VUP-Simulator:|
+置于底层#Đưa xuống dưới cùng:|
+快捷方式: 选择文件位置#Lối tắt: chọn vị trí tệp:|
+快捷键: 捕获按键#Phím nóng: bắt thao tác phím:|
+删除#Xóa:|
+显示名称#Tên hiển thị:|
+快捷键或文件位置或网站链接#Phím nóng, vị trí tệp hoặc liên kết trang web:|
+游戏版本#Phiên bản game :|
+已通过Steam[{0}]激活服务注册#Đã đăng ký qua dịch vụ kích hoạt Steam [{0}]:|
+ (兼容)# (Tương thích):|
+系统自带#Có sẵn trong hệ thống:|
+food#Thức ăn:|
+image#Hình ảnh:|
+lang#Gói ngôn ngữ:|
+pet#Hoạt ảnh thú cưng:|
+text#Bộ văn bản:|
+更好买#BetterBuy:|
+商品分类#Loại sản phẩm:|
+全部#Tất cả:|
+收藏#Yêu thích:|
+正餐#Món chính:|
+零食#Đồ ăn vặt:|
+饮料#Đồ uống:|
+功能性#Chức năng:|
+药品#Thuốc:|
+排序方式#Sắp xếp theo:|
+按名字#Tên:|
+按价格#Giá:|
+按饱腹度#Độ no:|
+按口渴度#Độ khát:|
+按体力#Thể lực:|
+按心情#Tâm trạng:|
+按健康#Sức khỏe:|
+升序#Tăng dần:|
+降序#Giảm dần:|
+停止工作#Dừng làm việc:|
+详细#Bảng chi tiết:|
+宠物已经生病, 通过服用药物可以恢复#Thú cưng đang ốm, uống thuốc sẽ khỏi:|
+已关闭数据计算, 可放心挂机#Đã tắt tính toán dữ liệu, bạn cứ yên tâm treo máy:|
+金钱#Tiền:|
+经验#Kinh nghiệm:|
+体力#Thể lực:|
+心情#Tâm trạng:|
+饱腹度#Độ no:|
+口渴度#Độ khát:|
+投喂#Cho ăn:|
+面板#Bảng:|
+睡觉#Ngủ:|
+学习#Học tập:|
+工作#Làm việc:|
+文案#Viết bài:|
+直播#Livestream:|
+睡觉中#Đang ngủ:|
+学习中#Đang học:|
+工作中#Đang làm:|
+文案中#Viết bài:|
+直播中#Livestream:|
+和桌宠说#Gửi tin nhắn:|
+按 Ctrl+Enter 发送#Nhấn Ctrl+Enter để gửi:|
+正在加载游戏\n该步骤可能会耗时比较长\n请耐心等待#Đang tải game\nBước này có thể mất nhiều thời gian\nXin hãy kiên nhẫn chờ:|
+退出桌宠#Thoát:|
+开发控制台#Bảng điều khiển:|
+反馈中心#Trung tâm phản hồi:|
+设置面板#Bảng cài đặt:|
+吃饭#Ăn:|
+喝水#Uống:|
+吃饭中#Đang ăn:|
+喝水中#Đang uống:|
+虚拟桌宠模拟器#VPet-Simulator:|
+点击此处开关鼠标穿透\n右键开关置于顶层\n长按挪动位置\n可在设置中关闭#Nhấp để bật/tắt chuột xuyên thấu\nNhấp phải để bật/tắt luôn ở trên cùng\nNhấn giữ để di chuyển\nCó thể tắt trong cài đặt:|
+操作教程#Hướng dẫn sử dụng:|
+重置位置与状态#Đặt lại vị trí và trạng thái:|
+桌宠重置成功#Đặt lại thú cưng thành công:|
+上传至Steam#Tải lên Steam:|
+ (版本高)# (Phiên bản cao hơn):|
+plugin#Plugin mã lệnh:|
+感谢以下MOD开发人员#Cảm ơn các nhà phát triển MOD sau:|
+DLL引用名单#Danh sách DLL tham chiếu:|
+桌宠管理开发控制台#Bảng điều khiển phát triển thú cưng:|
+动画列表#Danh sách hoạt ảnh:|
+双击查看动画效果#Nhấp đúp để xem hoạt ảnh:|
+选择状态模式:#Trạng thái::|
+动画播放#Phát hoạt ảnh:|
+双击添加/移除播放列表内容#Nhấp đúp để thêm/xóa nội dung danh sách phát:|
+显示逻辑#Logic hiển thị:|
+双击运行显示效果#Nhấp đúp để chạy hiệu ứng hiển thị:|
+说话#Nói chuyện:|
+输入要说的话,按说话键发送#Nhập văn bản rồi nhấn nút để thú cưng nói:|
+选择说话类型:#Hoạt ảnh::|
+在这里输入要说话的内容#Nhập nội dung muốn nói vào đây:|
+距离查看器#Trình xem khoảng cách:|
+启动距离查看器#Mở trình xem khoảng cách:|
+屏幕边缘距离#Khoảng cách tới mép màn hình:|
+左侧#Trái:|
+右侧#Phải:|
+上侧#Trên:|
+下侧#Dưới:|
+未翻译文档#Văn bản chưa dịch:|
+导出未翻译文档#Xuất văn bản chưa dịch:|
+反馈与错误提交#Phản hồi & báo lỗi:|
+类型:#Loại::|
+需要反馈的类型#Loại vấn đề cần phản hồi:|
+游戏内报错#Game báo lỗi:|
+逻辑计算错误#Lỗi tính toán logic:|
+数值设计不合理#Chỉ số thiết kế không hợp lý:|
+玩法与功能建议#Góp ý cách chơi & tính năng:|
+游玩心得分享#Chia sẻ trải nghiệm chơi:|
+描述:#Mô tả::|
+对于反馈的详细描述#Mô tả chi tiết vấn đề phản hồi:|
+详细描述\reg:如何触发这个报错#Mô tả chi tiết\rVD: cách gây ra lỗi này:|
+内容:#Nội dung::|
+提交:#Gửi kèm::|
+上传游戏存档#Tải lên bản lưu game:|
+联系:#Liên hệ::|
+提供联系方式以获得反馈,可不填#Để lại thông tin liên hệ để nhận phản hồi, có thể bỏ trống:|
+提供联系方式以获得反馈,可不填\reg:QQ430081239#Để lại thông tin liên hệ để nhận phản hồi, có thể bỏ trống\rVD: service@exlb.net:|
+提交#Gửi:|
+玩家取消上传存档#Người chơi đã hủy tải lên bản lưu:|
+秒#Giây:|
+停止#Dừng :|
+当前已{0}#Đang {0}, còn:|
+您的桌宠等级不足{0}/{2}\n无法进行{1}#Cấp của thú cưng chưa đủ {0}/{2}\nKhông thể {1}:|
+{0}取消#Hủy {0}:|
+搜索商品#Tìm sản phẩm:|
+购买后不自动关闭窗口#Không đóng sau khi mua:|
+凉茶#Trà thảo mộc mát:|
+购买#Mua:|
+经验值#Kinh nghiệm:|
+健康#Sức khỏe:|
+怕上火，喝广东咖啡！#Sợ nóng trong người? Uống cà phê Quảng Đông!:|
+收藏食物#Món yêu thích:|
+物品详情#Chi tiết món:|
+椰汁#Nước dừa:|
+白白胖胖，曲线圆润，要喝不加香油的椰O牌椰汁#Trắng trẻo mũm mĩm, đường cong tròn trịa, một ngày phải uống một hộp nước dừa nhé:|
+果汁#Nước cam tươi:|
+那个那个那个那个果汁分你一半#Nước cam gì gì đó, chia cho bạn một nửa:|
+可乐#Cola:|
+蓝色那个在日用品区谢谢#Loại màu xanh nằm ở mục đồ dùng hằng ngày nhé, cảm ơn:|
+盐汽水#Soda muối:|
+我一口盐汽水！#Để ta làm một ngụm soda muối nào!:|
+维他奶#Vitasoy:|
+点止汽水咁简单#Không chỉ là nước ngọt:|
+雷碧#Sprite:|
+透心扬，心飞凉#Sảng khoái tận tâm can, mát lạnh tung bay.:|
+ab钙奶#Sữa canxi AD:|
+健康美味，经济实惠#Tốt cho sức khỏe, ngon, lại rẻ:|
+速效救心丸#Viên nitroglycerin:|
+急急急，等下有得你急的。#Đang gấp hả, lát nữa còn có chuyện gấp hơn cho bạn.:|
+阿司匹林#Aspirin:|
+发烧去医院经常见的药，从小到大都不懂为什么长得和螺丝头一样#Thuốc hạ sốt hay gặp ở bệnh viện, từ nhỏ đến giờ tôi vẫn không hiểu sao nó lại giống cái đầu ốc vít:|
+香煎牛仔骨#Sườn cừu áp chảo:|
+好感度#Độ thân thiết:|
+开瓶红酒吧，上流#Mở thêm chai rượu, thế mới gọi là đẳng cấp:|
+布洛芬缓释胶囊#Viên nang Ibuprofen giải phóng chậm:|
+在以前的大瘟疫时代，曾经作为货币使用，最高的时候价值连城#Trong kỷ nguyên đại dịch trước, từng được dùng như tiền tệ, lúc đắt nhất thì có tiền cũng không mua nổi:|
+大力丸#Mestinon:|
+加入千年老山参，野生蜂王浆，人形何首乌，极品燕窝，九天贡胶，御用藏红花，天山雪莲，七彩灵芝，古墓牛黄，深海龙涎香，全部融于一炉。不止这些，更加入1米长的虫草，5米长的象拔蚌，剑齿虎骨，爱新觉罗紫河车，火星朝露水，黑玉断续膏，女娲的唾液，亚当的肋骨！#Bổ sung nhân sâm ngàn năm, sữa ong chúa hoang, hà thủ ô hình người, yến sào thượng hạng, a giao cửu thiên, nghệ tây cung đình, tuyết liên Thiên Sơn, linh chi bảy màu, ngưu hoàng cổ mộ, long diên biển sâu, tất cả hòa làm một. Chưa hết, còn thêm đông trùng hạ thảo dài 1 mét, ốc vòi voi dài 5 mét, xương hổ răng kiếm, tử hà xa Ái Tân Giác La, sương sớm Sao Hỏa, cao hắc ngọc đoạn tục, nước bọt Nữ Oa, xương sườn Adam!:|
+西冷牛排#Thăn ngoại:|
+开瓶拉菲吧，上流#Mở chai Lafite, thế mới gọi là đẳng cấp:|
+煎西冷牛排#Thăn bò chiên xù:|
+开瓶可乐吧，上流#Mở chai cola, thế mới gọi là đẳng cấp:|
+脑黑金#Bổ não Rhodiola:|
+过年过节不收礼！__________！(3分)#1. Lễ Tết thì nên tặng quà gì?:|
+红烧牛肉#Bò kho:|
+不是4块钱的，请放心#Không phải giá 4 đồng đâu, cứ yên tâm:|
+辣子鸡#Gà xào ớt:|
+当红辣子鸡哟#Gà chiên giòn rụm:|
+酸菜鱼#Cá nấu dưa chua:|
+人人皆是酸菜鱼#Ai rồi cũng là cá nấu dưa chua thôi:|
+健胃整肠丸#Thuốc đau bụng Wintex Tong:|
+这是什么？肚子疼？来两粒。这是什么？拉肚子？来两粒#Gì cơ? Đau dạ dày? Hai viên. Gì cơ? Tiêu chảy? Hai viên:|
+烧鹅#Ngỗng quay:|
+官方特意调整成鹅的，这让我文案不好做啊，我就要在这里写上烧鸡两个大字！#Nhà phát triển cố tình chỉnh thành 'ngỗng quay' làm tôi khó viết quảng cáo. Tôi muốn viết thật to chữ 'gà quay' ở đây!:|
+红烧狮子头#Thịt viên sư tử kho tàu:|
+芋头西米露#Chè khoai môn viên:|
+沙拉#Salad:|
+沙拉沙拉啦啦啦#Sa sa sa lát lát lát:|
+东坡肘子#Giò heo Đông Pha:|
+小知识：东坡肘子其实并非苏东坡之功，而是其妻子王弗的妙作#Kiến thức vui: giò heo Đông Pha thật ra không phải do Tô Đông Pha sáng tạo, mà là do vợ ông, Vương Phất, chế biến ra.:|
+罗宋汤#Súp củ dền:|
+咲夜！“给我吃!”#Sakuya! "Mau ăn đi!":|
+披萨#Pizza:|
+不要放菠萝！！！#Không được cho dứa vào!!:|
+盐焗鸡#Gà nướng muối:|
+谁说的腌鸡！站出来！#Ai bảo là gà ướp hả! Đứng lên coi!:|
+番茄意面#Mì Ý sốt cà chua:|
+只要不是巧克力酱什么都好说。。#Miễn không phải sốt sô-cô-la thì gì cũng được.:|
+梅菜扣肉#Thịt kho cải muối:|
+不会咬人的谢谢#Không cắn đâu, cảm ơn:|
+麻婆豆腐#Đậu phụ Mapo:|
+麻婆豆腐之所以叫麻婆豆腐是因为麻婆喜欢吃#Đậu phụ Mapo gọi là đậu phụ Mapo vì bà Mapo thích ăn:|
+666感冒灵颗粒#Tylenol:|
+老牌子，值得信任，有妈妈的味道。#Thương hiệu lâu đời, đáng tin, có mùi của mẹ.:|
+芝士焗虾#Tôm hùm đút lò phô mai:|
+焗虾闭嘴#Tôm đút lò nín thở:|
+华夫饼#Bánh mật ong:|
+蜜饼！小刻最爱！#Bánh mật ong! Ceobe thích nhất!:|
+纸包鸡#Gà gói giấy:|
+纸包鸡包纸包鸡包鸡包纸#Gà gói giấy gói gà gói giấy gói gà gói gà gói giấy:|
+南瓜吐司#Bánh mì nướng bí đỏ:|
+加了南瓜！是的！我加了南瓜！#Có bí đỏ! Đúng! Tôi đã cho bí đỏ vào!:|
+酿豆腐#Đậu phụ nhồi thịt:|
+你中有我，我中有你#Trong em có anh, trong anh có em:|
+三明治#Sandwich:|
+两面包夹芝士#Hai lát bánh mì kẹp phô mai:|
+鸡翅#Cánh gà:|
+红烧翅膀~我喜欢吃~#Cánh gà kho tàu~ em thích ăn lắm~:|
+面包#Bánh mì:|
+你还记得你吃过多少块面包吗#Bạn có nhớ mình đã ăn bao nhiêu ổ bánh mì rồi không?:|
+汉堡#Hamburger:|
+还想要汉O王？这价格不是华O士已经对你很好了。#Chiếc burger này khác hẳn hàng thật, rõ ràng to hơn ảnh quảng cáo. Nghe nói mỗi năm nó lớn thêm 4%, cứ theo đà này thì có thể phình ra đến ngày vũ trụ diệt vong.:|
+臭豆腐#Đậu phụ thối:|
+闻起来臭，吃起来也臭，就是越吃越香。#Ngửi thì thối, ăn cũng thối, nhưng càng ăn càng thấy thơm.:|
+压缩饼干#Lương khô ép:|
+饼干.rar#Bánh quy.rar:|
+钙片#Viên canxi:|
+郑重声明，本产品与同名影视产品没有一点关系。#Xin trịnh trọng tuyên bố: sản phẩm này không liên quan gì đến tác phẩm điện ảnh cùng tên.:|
+土力架#Soickers:|
+横扫自己，做回饥饿#Càn quét cơn đói, làm lại chính mình!:|
+炸鸡腿#Đùi gà rán:|
+你每吃一个炸鸡腿，就有0.5只鸡受到伤害。保护鸡鸡，从一次吃两个炸鸡腿做起！#Cứ mỗi chiếc đùi gà rán được ăn, có 0,5 con gà bị thương. Hãy bảo vệ loài gà bằng cách ăn một lần hai chiếc!:|
+黄牛#Bò Vàng:|
+放心，喝他的饮料不是他出钱你出命#Yên tâm, uống nước của hắn không đòi tiền, chỉ lấy mạng thôi:|
+猪肉脯#Khô heo:|
+你感觉在吃牛皮。。#Bạn cảm thấy như đang ăn da bò.:|
+能量饮料#Nước tăng lực:|
+能量饮料能够瞬间给予角色40点能量加成。使用时执行某些动作将会取消使用，有4秒使用时间。（以上都没有）#Nước tăng lực giúp nhân vật nhận ngay 40 điểm năng lượng. Thực hiện một số hành động khi đang dùng sẽ hủy việc sử dụng, thời gian dùng 4 giây. (Những điều trên là bịa):|
+维生素C含片#Viên ngậm vitamin C:|
+本产品为保健品不能代替药品#Sản phẩm này là thực phẩm bảo vệ sức khỏe, không thay thế được thuốc:|
+大鹏特饮#Nước uống đặc biệt Đại Bằng:|
+困了累了，大鹏特饮#Buồn ngủ mệt mỏi, uống Đại Bằng:|
+巧克力#Sô-cô-la:|
+纵享丝滑#Tận hưởng sự mượt mà:|
+冰激凌#Kem:|
+中国人免费领#Miễn phí cho người Trung Quốc:|
+咖啡饮料#Cà phê đóng chai:|
+不小心倒在键盘上效果更好哦！#Lỡ làm đổ lên bàn phím còn hay hơn đấy!:|
+核桃仁#Nhân quả óc chó:|
+这次不用自己带锤子了#Lần này bạn không cần tự mang búa đâu:|
+瓜子#Hạt dưa:|
+嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱#Tí tách tí tách tí tách tí tách tí tách tí tách tí tách tí tách tí tách tí tách tí tách tí tách tí tách tí tách tí tách tí tách:|
+火腿肠#Xúc xích:|
+肉做的棒子#Cây gậy làm bằng thịt:|
+爆米花#Bỏng ngô:|
+电影必备，吃不完也要买#Xem phim là phải có, dù ăn không hết cũng phải mua:|
+散射雪糕#Kem sundae:|
+三倍的快乐#Niềm vui nhân ba:|
+奶糖#Kẹo sữa:|
+小白兔牌#Thỏ trắng nhỏ:|
+薯片#Khoai tây chiên lát:|
+开趴必备#Tiệc tùng là phải có:|
+雪饼#Bánh gạo:|
+小时候的一口吃不下#Hồi nhỏ một cái tôi cũng ăn không hết:|
+娃仔小馒头#Bánh bao sữa bé xíu:|
+这是我们的宝贝~~#Đây là kho báu của tụi mình~~:|
+牛扎糖#Kẹo hạnh phúc:|
+好甜，像你一样#Ngọt quá, bạn cũng vậy:|
+泡泡糖#Kẹo cao su:|
+就吹吧你#Toàn là hơi thôi.:|
+花生米#Đậu phộng:|
+但凡有一粒花生米。。。#Mỗi khi có một hạt đậu phộng...:|
+老冰棍#Kem que kiểu cũ:|
+厂家正在考虑与辐射4联动中#Nhà sản xuất đang cân nhắc hợp tác với Fallout 4:|
+小布丁#Kẹo bình sữa:|
+没关系，小小的也很好吃#Không sao đâu, nhỏ cũng ngon mà:|
+软糖#Kẹo dẻo:|
+come on baby~#Bánh mì dẻo~ lại đây nào~:|
+绿色心情#Tâm trạng tốt:|
+几年前还是一块钱的呜呜呜#Mấy năm trước chỉ bán có một đồng thôi:|
+奶片#Viên sữa:|
+希望你们永远不会知道这个药。。。#Mong bạn mãi mãi không cần biết đến loại thuốc này...:|
+牛板筋#Gân bò:|
+只要来一根，大家都是好兄弟#Chỉ một xiên thôi, tụi mình là anh em:|
+戒指糖#Vòng đường:|
+这不比那个不能吃的破石头有用多了#Hữu ích hơn nhiều so với cục đá ngốc không ăn được kia:|
+太阳系#Hệ Mặt Trời:|
+没钱也能吃,可以用来拯救存档(生病), 没事别吃这个#Ăn không tốn tiền, dùng để cứu bản lưu (bị ốm). Không có việc gì thì đừng ăn món này:|
+地球#Trái Đất:|
+没钱也能吃,可以用来拯救存档(饥饿/口渴不足), 没事别吃这个#Ăn không tốn tiền, dùng để cứu bản lưu (đói/khát). Không có việc gì thì đừng ăn món này:|
+分钟#Phút:|
+钱#$:|
+未翻译文档提交#Gửi văn bản chưa dịch:|
+{0:f1} 秒#{0:f1} giây:|
+SettingWidth#850:|
+SettingMenuWidth#200:|

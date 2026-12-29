@@ -1,0 +1,40 @@
+关闭聊天框#Đóng hộp trò chuyện:|
+当前存档Hash验证信息#Xác thực hash bản lưu hiện tại::|
+操作#Tùy chọn:|
+虚拟桌宠模拟器 规格#Thông tin VPet-Simulator:|
+吉娜#Gina:|
+通过#Đạt:|
+失败#Không đạt:|
+自定义聊天接口#Giao diện trò chuyện tùy chỉnh:|
+聊天框已关闭#Đã đóng hộp trò chuyện:|
+尝试加载游戏存档#Đang thử tải bản lưu game:|
+尝试加载Steam内容#Đang thử tải nội dung Steam:|
+尝试加载游戏动画#Đang thử tải hoạt ảnh:|
+有效度#Hiệu quả:|
+喜好度#Độ yêu thích:|
+桌宠图形渲染的分辨率,越高图形越清晰\r但是高分辨率会占用更多内存\r重启后生效#Độ phân giải dùng để vẽ hình trên màn hình.\rĐặt càng cao thì càng nét, nhưng độ phân giải cao sẽ tốn nhiều bộ nhớ hơn\rCó hiệu lực sau khi khởi động lại:|
+渲染分辨率#Độ phân giải hiển thị:|
+清理缓存#Xóa bộ nhớ đệm:|
+清理缓存的动画,声音文件#Xóa bộ nhớ đệm của hoạt ảnh và tệp âm thanh.:|
+音乐识别设置#Cài đặt nhận diện nhạc:|
+设置识别音乐播放特殊动作阈值#Đặt ngưỡng nhận diện để thực hiện các động tác theo nhạc.:|
+当前播放音量大小#Âm lượng đang phát:|
+触发音量#Âm lượng kích hoạt:|
+当实时播放音量达到该值时运行音乐动作#Thực hiện động tác nhạc khi âm lượng đạt mức này.:|
+当实时播放音量达到该值时运行特殊音乐动作#Thực hiện động tác nhạc đặc biệt khi âm lượng đạt mức này.:|
+高潮音量#Âm lượng cao trào:|
+Happyly#Vui vẻ:|
+Nomally#Bình thường:|
+PoorConditionly#Không khỏe:|
+Illly#Bị ốm:|
+MOD加载错误,是MOD({0})导致的\n如有可能请发送 错误信息截图和引发错误之前的操作 给开发者:service@exlb.net\n感谢您对游戏开发的支持\n#Lỗi tải MOD, do MOD({0}) gây ra\nNếu có thể, hãy gửi ảnh chụp thông báo lỗi và thao tác trước khi gặp lỗi cho nhà phát triển: service@exlb.net\nCảm ơn bạn đã ủng hộ việc phát triển game\n:|
+游戏发生错误,可能是#Game gặp lỗi, có thể là do :|
+游戏致命性错误#Lỗi nghiêm trọng của game:|
+游戏或者MOD#Game hoặc MOD:|
+导致的\n如有可能请发送 错误信息截图和引发错误之前的操作 给开发者:service@exlb.net\n感谢您对游戏开发的支持\n#gây ra\nNếu có thể, hãy gửi ảnh chụp thông báo lỗi và thao tác trước khi gặp lỗi cho nhà phát triển: service@exlb.net\nCảm ơn bạn đã ủng hộ việc phát triển game\n:|
+清理指令已下达,下次启动桌宠时生效#Đã gửi lệnh dọn dẹp, có hiệu lực ở lần khởi động thú cưng tiếp theo:|
+服务器超载,请稍后重试#Máy chủ quá tải, vui lòng thử lại sau:|
+存档损毁,无法加载该备份\n请更换备份重试#Bản lưu bị hỏng, không thể tải bản sao lưu này\nHãy chọn bản sao lưu khác rồi thử lại:|
+存档损毁#Bản lưu bị hỏng:|
+存档损毁,无法加载该存档\n可能是数据溢出/超模导致的#Bản lưu bị hỏng, không thể tải bản lưu này\nCó thể do dữ liệu bị tràn/vượt mức:|
+存档损毁,无法加载该存档\n可能是上次储存出错或Steam云同步导致的\n请在设置中加载备份还原存档#Bản lưu bị hỏng, không thể tải bản lưu này\nCó thể do lần lưu trước bị lỗi hoặc do đồng bộ đám mây Steam\nHãy vào cài đặt tải bản sao lưu để khôi phục:|

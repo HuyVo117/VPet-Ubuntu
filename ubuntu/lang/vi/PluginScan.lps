@@ -1,0 +1,91 @@
+查看代码检测结果#Xem kết quả quét mã:|
+代码检测出以下结果:#Kết quả quét mã::|
+代码检测发现高危险项, 已阻止加载。#Quét mã phát hiện vấn đề rủi ro cao. Đã chặn tải.:|
+高危险行为#Hành vi rủi ro cao:|
+中危险行为#Hành vi rủi ro trung bình:|
+低风险行为#Hành vi rủi ro thấp:|
+普通行为#Hành vi bình thường:|
+已阻止加载#Đã chặn tải:|
+行为详情未完整显示#Chi tiết hành vi chưa đầy đủ:|
+未检测到需要提示的行为#Không phát hiện hành vi cần chú ý:|
+代码插件检测#Quét mã plugin:|
+以下 MOD 的代码未加载。普通资源仍可用；原因可在 MOD 管理中查看。#Mã của các MOD sau chưa được tải, tài nguyên thông thường vẫn dùng được. Xem lý do trong Quản lý MOD.:|
+代码插件检测: {0}#Quét mã plugin: {0}:|
+没有需要检测的代码 DLL#Không có DLL mã để quét:|
+官方认证#Chứng nhận chính thức:|
+有效签名#Chữ ký hợp lệ:|
+详情过多, 仅显示前 1000 项；检测仍覆盖全部 DLL。#Chỉ hiện 1000 chi tiết đầu tiên. Tất cả DLL vẫn được quét.:|
+包含原生代码#Chứa mã gốc:|
+调用原生函数#Gọi hàm gốc:|
+间接调用原生或动态代码#Gọi gián tiếp mã gốc hoặc mã động:|
+DLL 引用了外置资源, 未读取其内容#DLL tham chiếu tài nguyên bên ngoài chưa được đọc nội dung:|
+包含额外托管模块, 无法在 DLL 范围内完成检查#Có thêm mô-đun managed nên không thể quét trọn vẹn trong DLL:|
+文件或代码超出检测上限#Tệp hoặc mã vượt giới hạn quét:|
+无法完整读取 DLL, 方法体或资源#Không đọc được đầy đủ DLL, thân phương thức hoặc tài nguyên:|
+检测未完成, 未启用代码插件#Quét chưa xong. Plugin mã lệnh chưa được bật:|
+删除文件或目录#Xóa tệp hoặc thư mục:|
+监视文件变化#Theo dõi thay đổi tệp:|
+访问内存映射文件#Truy cập tệp ánh xạ bộ nhớ:|
+删除注册表项#Xóa mục registry:|
+写入注册表#Ghi vào registry:|
+访问注册表#Truy cập registry:|
+访问网络#Truy cập mạng:|
+启动外部程序#Chạy chương trình bên ngoài:|
+模拟键盘输入#Giả lập nhập bàn phím:|
+读取剪贴板#Đọc bộ nhớ tạm:|
+修改剪贴板#Thay đổi bộ nhớ tạm:|
+加载或生成动态代码#Tải hoặc tạo mã động:|
+反射或修改运行时行为#Dùng reflection hoặc sửa hành vi lúc chạy:|
+使用 Harmony, 可修改程序运行时的方法行为#Dùng Harmony, có thể thay đổi hành vi phương thức lúc chạy:|
+访问原生代码或内存#Truy cập mã gốc hoặc bộ nhớ:|
+加载 XAML 或界面资源#Tải XAML hoặc tài nguyên giao diện:|
+反序列化对象#Giải tuần tự đối tượng:|
+访问插件授权或快捷操作设置#Truy cập cài đặt cấp quyền plugin hoặc lối tắt:|
+执行快捷操作, 启动程序或模拟输入#Chạy lối tắt, mở chương trình hoặc giả lập thao tác nhập:|
+获取 Steam 身份认证票据#Lấy vé xác thực Steam:|
+访问联机服务及 Steam 身份认证#Truy cập dịch vụ nhiều người chơi và xác thực Steam:|
+上传游戏存档和设置#Tải lên bản lưu và cài đặt game:|
+保存游戏数据, 可能同步云存档#Lưu dữ liệu game và có thể đồng bộ đám mây:|
+打开外部链接, 文件或程序#Mở liên kết ngoài, tệp hoặc chương trình:|
+向其他玩家发送数据#Gửi dữ liệu cho người chơi khác:|
+导出图片文件#Xuất tệp ảnh:|
+读取图片资源#Đọc tài nguyên ảnh:|
+访问桌宠设置#Truy cập cài đặt VPet:|
+访问宿主加载或授权逻辑#Truy cập logic tải hoặc cấp quyền của chương trình chủ:|
+获取或使用 Steam 身份认证票据#Lấy hoặc dùng vé xác thực Steam:|
+写入或删除 Steam 云文件#Ghi hoặc xóa tệp trên đám mây Steam:|
+发布或修改创意工坊内容#Đăng hoặc sửa nội dung Workshop:|
+通过 Steam 收发数据#Gửi hoặc nhận dữ liệu qua Steam:|
+使用 Steam 语音#Dùng giọng nói Steam:|
+包含浏览器, 钱包或账号数据的路径特征#Chứa mẫu đường dẫn liên quan đến trình duyệt, ví hoặc dữ liệu tài khoản:|
+资源中包含程序映像或脚本#Tài nguyên chứa tệp chương trình hoặc script:|
+附带 C/id 源码，运行时可能编译执行#Kèm mã nguồn C/id có thể được biên dịch và chạy lúc chạy:|
+包含自定义序列化资源#Chứa tài nguyên tuần tự hóa tùy chỉnh:|
+包含 WPF 界面资源#Chứa tài nguyên WPF:|
+无法识别资源内容, 未完成检查#Nội dung tài nguyên không nhận diện được. Quét chưa xong:|
+[无法分析内部行为]#[Không phân tích được hành vi bên trong]:|
+高风险(未能检查的 DLL 或资源)#Rủi ro cao (DLL hoặc tài nguyên chưa kiểm tra):|
+中风险(原生代码)#Rủi ro trung bình (mã gốc):|
+低风险(WPF 界面资源)#Rủi ro thấp (tài nguyên WPF):|
+读取注册表#Đọc registry:|
+请求注册表写权限或权限不明#Yêu cầu quyền ghi registry hoặc không rõ mức quyền:|
+检查剪贴板格式#Kiểm tra định dạng có trong bộ nhớ tạm:|
+读取桌宠目录#Đọc trong thư mục VPet:|
+写入桌宠目录#Ghi trong thư mục VPet:|
+写入系统临时目录#Ghi vào thư mục tạm của hệ thống:|
+读取桌宠目录外#Đọc ngoài thư mục VPet:|
+写入桌宠目录外#Ghi ngoài thư mục VPet:|
+读取文件(目录不明)#Đọc tệp (không rõ thư mục):|
+写入文件(目录不明)#Ghi tệp (không rõ thư mục):|
+打开桌宠目录内的文件(读写方式不明)#Mở tệp trong thư mục VPet (không rõ kiểu truy cập):|
+打开桌宠目录外的文件(读写方式不明)#Mở tệp ngoài thư mục VPet (không rõ kiểu truy cập):|
+打开文件(目录和读写方式不明)#Mở tệp (không rõ thư mục và kiểu truy cập):|
+插件入口 DLL 冲突, 本次无法加载这个插件。#DLL khởi đầu của plugin bị trùng. Không thể tải plugin này.:|
+要加载的文件: {0}#Tệp được yêu cầu: {0}:|
+已加载的文件: {0}#Đã được tải: {0}:|
+检测后, 插件目录中的 DLL 清单发生了变化。#Danh sách DLL trong thư mục plugin đã thay đổi sau khi quét.:|
+检测后, 这个 DLL 的内容发生了变化。#DLL này đã thay đổi sau khi quét.:|
+桌宠仍在使用更新前的入口 DLL, 请重启桌宠以加载新版本。#VPet vẫn đang dùng DLL khởi đầu cũ. Hãy khởi động lại VPet để tải bản mới.:|
+无法重新核对插件文件, 请检查文件后重试。#Không kiểm tra lại được tệp plugin. Hãy kiểm tra tệp rồi thử lại.:|
+读取 MOD 目录#Đọc thư mục MOD:|
+写入 MOD 数据目录#Ghi vào thư mục dữ liệu MOD:|

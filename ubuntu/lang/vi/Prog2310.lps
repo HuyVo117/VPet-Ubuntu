@@ -1,0 +1,68 @@
+统计面板#Bảng thống kê:|
+搜索统计#Tìm trong thống kê:|
+数量#Số lượng:|
+详情面板#Bảng chi tiết:|
+购买次数#Mua:|
+统计#Thống kê:|
+0_feel#Số lần tâm trạng về 0:|
+0_f_sd#Số lần tâm trạng và độ khát cùng về 0:|
+autogift#Số lần tự mua quà:|
+bb_food#Tổng chi cho hàng đặc biệt:|
+0_sd_sf#Số lần độ no và độ khát cùng về 0:|
+0_strengthdrink#Số lần độ khát về 0:|
+0_strengthfood#Số lần độ no về 0:|
+100_all#Số lần đầy trạng thái:|
+ill_nomoney#Số lần ốm mà không có tiền:|
+autobuy#Số lần tự mua đồ:|
+bb_drink#Tổng chi đồ uống:|
+bb_drug_exp#Tổng kinh nghiệm từ thuốc:|
+bb_drug#Tổng chi thuốc:|
+bb_functional#Tổng chi món chức năng:|
+bb_gift#Tổng chi quà tặng:|
+bb_gift_like#Tổng độ thân thiết từ quà:|
+bb_meal#Tổng chi món chính:|
+bb_snack#Tổng chi đồ ăn vặt:|
+betterbuy#Tổng chi trên BetterBuy:|
+buytimes#Số lần mua trên BetterBuy:|
+level#Cấp:|
+level_g_money#Số lần cấp lớn hơn tiền:|
+likability#Độ thân thiết:|
+menu_pop#Số lần mở thanh công cụ:|
+money#Tiền:|
+move_length#Quãng đường di chuyển (px):|
+music#Số lần nhảy theo nhạc:|
+open_times#Số lần mở game:|
+say_exp_p#Kinh nghiệm tăng khi nói chuyện:|
+say_exp_d#Kinh nghiệm giảm khi nói chuyện:|
+say_like_p#Độ thân thiết tăng khi nói chuyện:|
+say_like_d#Độ thân thiết giảm khi nói chuyện:|
+say_money_p#Tiền tăng khi nói chuyện:|
+say_money_d#Tiền giảm khi nói chuyện:|
+say_times#Số lần nói chuyện:|
+single_profit_exp#Kinh nghiệm nhận trong một lần làm:|
+single_profit_money#Tiền nhận trong một lần làm:|
+sleep_time#Thời gian ngủ (giây):|
+study_time#Thời gian học (giây):|
+total_time#Tổng thời gian (giây):|
+touch_body#Số lần chạm người:|
+touch_head#Số lần xoa đầu:|
+work_time#Thời gian làm việc (giây):|
+eval_active_days#Số ngày hoạt động:|
+eval_active_streak#Chuỗi ngày hiện tại:|
+eval_longest_active_streak#Chuỗi ngày dài nhất:|
+eval_last_active_day#Ngày hoạt động gần nhất:|
+eval_longest_session_seconds#Phiên dài nhất (giây):|
+eval_recent_7_days_seconds#Thời gian bên nhau 7 ngày qua (giây):|
+eval_recent_30_days_seconds#Thời gian bên nhau 30 ngày qua (giây):|
+eval_work_started#Số lần bắt đầu làm việc:|
+eval_work_completed#Số lần hoàn thành công việc:|
+eval_work_completion_rate#Tỉ lệ hoàn thành công việc (0-1):|
+eval_work_total_money#Tổng thu nhập từ công việc:|
+eval_study_started#Số lần bắt đầu học:|
+eval_study_completed#Số lần hoàn thành học:|
+eval_study_completion_rate#Tỉ lệ hoàn thành học (0-1):|
+eval_study_total_exp#Tổng kinh nghiệm từ học:|
+eval_day#Thời gian bên nhau mỗi ngày (giây):|
+eval_month#Thời gian bên nhau mỗi tháng (giây):|
+eval_work_project#Số lần theo từng công việc:|
+eval_study_project#Số lần theo từng môn học:|

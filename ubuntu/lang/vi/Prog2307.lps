@@ -1,0 +1,68 @@
+体力-{0:0./id} 心情+{1:0./id}#Thể lực: -{0:0./id}, Tâm trạng: +{1:0./id}:|
+您的桌宠 {0} 生病啦,没法进行{1}#Thú cưng {0} của bạn bị ốm, không thể {1}:|
+{2}完成啦, 累计赚了 {0:f2} 金钱\n共计花费了{1}分钟#Hoàn thành {2}: nhận được {0:f2} tiền\nTổng thời gian: {1} phút:|
+小时#Giờ:|
+获得经验值#Nhận kinh nghiệm:|
+剩余{0}时间#Còn lại của {0}:|
+累计金钱收益#Kiếm tiền:|
+未知的图像位置: #Vị trí hình không xác định: :|
+未知的图像类型: #Loại hình không xác định::|
+由于插件引起的自定按钮加载错误#Lỗi tải nút tùy chỉnh do plugin:|
+快捷键运行失败:无法运行指定内容#Chạy phím nóng thất bại: không chạy được nội dung đã chỉ định:|
+启动错误#Lỗi khởi động:|
+缺少模组Core,无法启动桌宠#Thiếu MOD Core, không thể khởi động thú cưng:|
+萝莉斯#Lolis:|
+由于插件引起的游戏启动错误#Lỗi khởi động game do plugin:|
+你好#Xin chào :|
+欢迎使用虚拟桌宠模拟器!\n如果遇到桌宠爬不见了,可以在我这里设置居中或退出桌宠#Chào mừng bạn đến với VPet-Simulator!\nNếu không tìm thấy thú cưng, bạn có thể đặt lại vị trí hoặc thoát thú cưng tại đây.:|
+欢迎使用虚拟桌宠模拟器\n这是个中期的测试版,若有bug请多多包涵\n欢迎加群虚拟主播模拟器430081239或在菜单栏-管理-反馈中提交bug或建议#Chào mừng bạn đến với VPet-Simulator\nĐây là bản thử nghiệm, nếu có lỗi xin hãy thông cảm\n Mời bạn ghé https://github.com/LorisYounger/VPet hoặc gửi phản hồi tại Menu - Cài đặt - Trung tâm phản hồi:|
+{0} 未加载代码插件#Plugin mã lệnh {0} chưa được tải:|
+模组 {0} 的代码插件损坏\n虚拟桌宠模拟器未能成功加载该插件\n请联系MOD作者修复该问题#Plugin mã lệnh của mô-đun {0} bị hỏng\nVPet-Simulator không tải được plugin này\nHãy liên hệ tác giả MOD để sửa:|
+由于 {0} 包含代码插件\n虚拟桌宠模拟器已自动停止加载该插件\n请手动前往设置允许启用该mod 代码插件#Vì {0} có chứa plugin mã lệnh\nVPet-Simulator đã tự dừng tải plugin này\nHãy vào cài đặt để bật plugin mã lệnh của MOD:|
+该模组已停用#MOD này đã bị tắt:|
+[认证]#[Đã chứng nhận]:|
+[签名]#[Đã ký]:|
+所有可执行文件#Tất cả tệp thực thi:|
+金钱不足#Không đủ tiền:|
+请使用口语化的、可爱的、女性化的、调皮的语言风格和我交流. 你是一只桌宠, 你的名字叫{Name}, 你喜欢玩 虚拟主播模拟器. 你需要尝试体会我与你对话中的感情、产生自己的情感并尽可能给出可爱的回答#Hãy trò chuyện với tôi bằng văn phong thân mật, đáng yêu, nữ tính và tinh nghịch. Bạn là một thú cưng trên màn hình, tên bạn là {Name}, bạn thích chơi VPet-Simulator. Hãy cố cảm nhận cảm xúc trong lời tôi nói, tự tạo ra cảm xúc của mình và trả lời thật dễ thương:|
+未找到对应类型图像资源#Không tìm thấy tài nguyên hình thuộc loại tương ứng:|
+当前正在播放#Đang phát:|
+当前正在运行#Đang chạy:|
+暂无该说话方法#Không có kiểu nói này:|
+尚未激活 您可能需要启动Steam或去Steam上免费领个#Chưa kích hoạt. Bạn có thể cần mở Steam hoặc vào Steam nhận miễn phí:|
+ (版本低)# (Phiên bản thấp):|
+未登录#Chưa đăng nhập:|
+停用失败#Tắt thất bại:|
+模组 Core 为<虚拟桌宠模拟器>核心文件,无法停用#Core là tệp lõi của <VPet-Simulator>, không thể tắt:|
+上传MOD需要Steam登录#Cần đăng nhập Steam để tải MOD lên:|
+请先登录Steam后才能上传文件#Bạn cần đăng nhập Steam mới tải tệp lên được:|
+MOD上传失败#Tải MOD lên thất bại:|
+模组 Core 为<虚拟桌宠模拟器>核心文件,无法发布\n如需发布自定义内容,请复制并更改名称#Core là tệp lõi của <VPet-Simulator>, không thể đăng\nNếu muốn đăng nội dung tùy chỉnh, hãy sao chép rồi đổi tên:|
+封面图片(icon.png)大于500kb,请修改后重试#Logo (icon.png) lớn hơn 500KB, hãy chỉnh lại rồi thử lại:|
+MOD上传成功#Tải MOD lên thành công:|
+{0} 成功上传至WorkShop服务器\n是否跳转至创意工坊页面进行编辑详细介绍和图标?#{0} đã được tải lên máy chủ Workshop thành công\nBạn có muốn đến trang Workshop để sửa mô tả và biểu tượng không?:|
+MOD上传失败 {0}#Tải MOD lên thất bại {0}:|
+{0} 成功上传至WorkShop服务器\n是否跳转至创意工坊页面进行编辑新内容?#{0} đã được tải lên máy chủ Workshop thành công\nBạn có muốn đến trang Workshop để sửa nội dung cập nhật không?:|
+MOD更新成功#Cập nhật MOD thành công:|
+任务完成#Đã hoàn thành:|
+是否启用 {0} 的代码插件?\n一经启用,该插件将会允许访问该系统(包括外部系统)的所有数据\n如果您不确定,请先使用杀毒软件查杀检查#Bật plugin mã lệnh của {0}? \nSau khi bật, plugin này có thể truy cập toàn bộ dữ liệu của hệ thống (kể cả ngoài game)\nNếu không chắc chắn, hãy dùng phần mềm diệt virus để kiểm tra trước:|
+启用 {0} 的代码插件?#Bật plugin mã lệnh của {0}?:|
+重启游戏#Khởi động lại game:|
+是否退出游戏<虚拟桌宠模拟器>?\n请注意保存游戏#Thoát <VPet-Simulator>?\nHãy nhớ lưu game:|
+权限不足#Không đủ quyền:|
+创建快捷方式失败,权限不足\n请以管理员身份运行后重试#Tạo lối tắt thất bại, không đủ quyền\nHãy chạy bằng quyền quản trị rồi thử lại:|
+桌宠重置失败#Đặt lại thú cưng thất bại:|
+是否加载该备份存档? 当前游戏数据会丢失#Tải bản sao lưu này? Dữ liệu game hiện tại sẽ mất:|
+您不是Steam用户，无法使用反馈中心\n欢迎加入虚拟主播模拟器群430081239反馈问题#Bạn không phải người dùng Steam nên không dùng được Trung tâm phản hồi\nMời bạn phản hồi tại https://github.com/LorisYounger/VPet:|
+非Steam用户无法使用反馈中心#Người dùng không có Steam không dùng được Trung tâm phản hồi:|
+问题详细描述是反馈具体问题\n例如如何触发这个报错,游戏有什么地方不合理等#Hãy mô tả chi tiết vấn đề cụ thể\nVí dụ: lỗi này xảy ra thế nào, chỗ nào trong game chưa hợp lý...:|
+请填写问题描述#Hãy điền mô tả vấn đề:|
+感谢您的反馈和提交#Cảm ơn bạn đã gửi phản hồi:|
+您的反馈已提交成功,感谢您的反馈与提交\nVOS将会尽快处理您的反馈并做的更好#Phản hồi của bạn đã được gửi thành công, cảm ơn bạn\nVOS sẽ xử lý sớm nhất có thể và làm tốt hơn:|
+您今天的反馈次数已达上限#Hôm nay bạn đã đạt giới hạn số lần phản hồi:|
+您今天的反馈次数已达上限,请明天再来反馈.\n或欢迎加入虚拟主播模拟器群430081239反馈问题#Hôm nay bạn đã đạt giới hạn số lần phản hồi, hãy quay lại vào ngày mai.\nHoặc phản hồi tại https://github.com/LorisYounger/VPet:|
+反馈提交失败,遇到错误#Gửi phản hồi thất bại, có lỗi xảy ra:|
+反馈上传失败\n欢迎加入虚拟主播模拟器群430081239手动反馈问题\n服务器消息:#Gửi phản hồi thất bại\nMời bạn phản hồi thủ công tại https://github.com/LorisYounger/VPet\nThông báo từ máy chủ::|
+反馈上传失败,可能是网络或其他问题导致无法上传\n欢迎加入虚拟主播模拟器群430081239手动反馈问题\n#Gửi phản hồi thất bại, có thể do mạng hoặc lý do khác\nMời bạn phản hồi thủ công tại https://github.com/LorisYounger/VPet\n:|
+存档名称:{0}\n存档等级:{1}\n存档金钱:{2}\nHashCheck:{3}\n是否加载该备份存档? 当前游戏数据会丢失#Tên bản lưu: {0}\nCấp: {1}\nTiền: {2}\nHashCheck: {3}\nTải bản sao lưu này? Dữ liệu game hiện tại sẽ mất:|
+{0} 上传至WorkShop服务器失败\n请检查网络后重试\n请注意:上传和下载工坊物品可能需要良好的网络条件\n失败原因:{1}#Tải {0} lên máy chủ Workshop thất bại\nHãy kiểm tra mạng rồi thử lại\nLưu ý: tải lên và tải xuống vật phẩm Workshop có thể cần kết nối mạng tốt\nLý do thất bại: {1}:|

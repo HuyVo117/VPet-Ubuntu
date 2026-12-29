@@ -1,0 +1,107 @@
+MOD移动设计错误#Lỗi thiết kế di chuyển của MOD:|
+当前动画移动设计错误: 已到达边界 左侧\n动画名称: {0}\n距离: {1}#Lỗi thiết kế di chuyển của hoạt ảnh hiện tại: chạm mép trái\nTên hoạt ảnh: {0}\nKhoảng cách: {1}:|
+当前动画移动设计错误: 已到达边界 右侧\n动画名称: {0}\n距离: {1}#Lỗi thiết kế di chuyển của hoạt ảnh hiện tại: chạm mép phải\nTên hoạt ảnh: {0}\nKhoảng cách: {1}:|
+当前动画移动设计错误: 已到达边界 上侧\n动画名称: {0}\n距离: {1}#Lỗi thiết kế di chuyển của hoạt ảnh hiện tại: chạm mép trên\nTên hoạt ảnh: {0}\nKhoảng cách: {1}:|
+当前动画移动设计错误: 已到达边界 下侧\n动画名称: {0}\n距离: {1}#Lỗi thiết kế di chuyển của hoạt ảnh hiện tại: chạm mép dưới\nTên hoạt ảnh: {0}\nKhoảng cách: {1}:|
+取消#Hủy:|
+{0}花费${3}{4}的给{1}买了{2}#{0} đã tốn ${3}{4} mua {2} cho {1}:|
+抽成#Phần trăm:|
+请选择# Hãy chọn :|
+套餐#Gói:|
+工作时间过长#Thời gian làm việc quá dài:|
+工作时间过长,请添加更多的休息时间#Thời gian làm việc quá dài, hãy thêm thời gian nghỉ:|
+暂无签署套餐#Chưa ký gói nào:|
+效率#Hiệu suất:|
+签署失败#Ký thất bại:|
+套餐已激活#Gói đã được kích hoạt:|
+工作套餐已激活,是否替换?#Gói công việc đã được kích hoạt, bạn có muốn thay thế không?:|
+学习套餐已激活,是否替换?#Gói học tập đã được kích hoạt, bạn có muốn thay thế không?:|
+签署成功#Ký thành công:|
+套餐 {0} 签署成功#Ký thành công gói {0}:|
+套餐未激活#Gói chưa được kích hoạt:|
+工作套餐未激活,请前往日程表签署工作中介套餐#Gói công việc chưa được kích hoạt. Hãy vào Thời gian biểu để ký gói môi giới việc làm:|
+工作套餐等级不足({0}/{1}),\n请选择更低等级要求/倍率的工作或前往日程表签署新的工作中介套餐#Cấp gói công việc không đủ ({0}/{1}),\nHãy chọn công việc yêu cầu cấp/hệ số thấp hơn hoặc vào Thời gian biểu ký gói môi giới việc làm mới:|
+套餐等级不足#Cấp gói không đủ:|
+学习套餐未激活,请前往日程表签署培训机构套餐#Gói học tập chưa được kích hoạt. Hãy vào Thời gian biểu để ký gói của trung tâm đào tạo:|
+学习套餐等级不足({0}/{1}),\n请选择更低等级要求/倍率的学习或前往日程表签署新的培训机构套餐#Cấp gói học tập không đủ ({0}/{1}),\nHãy chọn môn học yêu cầu cấp/hệ số thấp hơn hoặc vào Thời gian biểu ký gói trung tâm đào tạo mới:|
+等级不足#Cấp không đủ:|
+等级不足15级,无法使用日程表#Dưới cấp 15 chưa dùng được Thời gian biểu:|
+已启用#Đã bật:|
+已禁用#Đã tắt :|
+已损坏#Đã hỏng:|
+未知, 可能是{0}#Không rõ, có thể là {0}:|
+模组载入错误\n路径:{0}\n异常:{1}#Lỗi tải mô-đun\nĐường dẫn: {0}\nNgoại lệ: {1}:|
+确定清空吗#Bạn chắc chắn muốn xóa sạch:|
+未在路径\n{0}\n中找到模组#Không tìm thấy mô-đun tại đường dẫn\n{0}\n:|
+当前设置未保存 确定要保存吗#Cài đặt hiện tại chưa lưu. Bạn chắc chắn muốn lưu:|
+确定全部重置吗#Bạn chắc chắn muốn đặt lại tất cả:|
+确定全部保存吗#Bạn chắc chắn muốn lưu tất cả:|
+确定重置设置吗\n名称: {0}\n路径: {1}#Bạn chắc chắn muốn đặt lại cài đặt? \nTên: {0}\nĐường dẫn: {1}:|
+设置载入失败, 是否强制载入并重置\n[是]: 载入并重置\t[否]: 取消载入\n名称: {0}\n路径: {1}\n异常: {2}#Tải cài đặt thất bại. Bạn có muốn buộc tải và đặt lại không? \n[Có]: Tải và đặt lại \t[Không]: Hủy tải \nTên: {0} \nĐường dẫn: {1} \nNgoại lệ: {2}:|
+载入设置出错#Lỗi tải cài đặt:|
+日程表#Thời gian biểu:|
+添加至日程表#Thêm vào thời gian biểu:|
+机构签署#Ký với đơn vị:|
+工作中介#Môi giới:|
+培训机构#Trung tâm:|
+当前套餐#Gói hiện tại:|
+选择等级#Chọn cấp:|
+可用等级#Cấp có thể dùng:|
+持续时间#Thời hạn:|
+天#ngày:|
+办理费用#Phí dịch vụ:|
+签署#Ký:|
+剩余时间#Thời gian còn lại:|
+截止日期#Hạn chót:|
+日程安排#Lịch hoạt động:|
+添加休息#Thêm giờ nghỉ:|
+合计#Tổng số tiền:|
+工作时间#Thời gian làm việc:|
+休息时间#Thời gian nghỉ:|
+停止日程#Dừng thời gian biểu:|
+开始日程#Bắt đầu thời gian biểu:|
+日程表将在15级开放#Thời gian biểu mở ở cấp 15:|
+大佬套餐#Gói lớn:|
+基础套餐#Gói cơ bản:|
+补习班#Lớp luyện thi:|
+琪露诺的算术教室#Lớp số học của Cirno:|
+休息#Nghỉ một lát:|
+当前日程进度#Tiến độ thời gian biểu:|
+上移#Chuyển lên:|
+下移#Chuyển xuống:|
+学习内容#Nội dung học:|
+玩耍内容#Nội dung chơi:|
+萌新套餐#Gói người mới:|
+实习#Thực tập:|
+交学费#Đóng học phí:|
+桌宠会员专属#Gói riêng cho hội viên VPet:|
+入职体验#Trải nghiệm nhập môn:|
+从入门到入土#Từ nhập môn đến nhập quan:|
+老兵夏令营#Trại hè cựu binh:|
+速成班#Khóa cấp tốc:|
+暑假班#Lớp học hè:|
+体验课#Lớp trải nghiệm:|
+基础套餐，给你们看标准的，反正也没人用。#Gói cơ bản, viết đúng chuẩn cho có, đằng nào cũng chẳng ai dùng.:|
+要求低，萌新很友好，但是抽成多了，欺负新来的。#Yêu cầu thấp, thân thiện với người mới, có điều hoa hồng cao quá:|
+哇，等级好高！是大佬！#Oa, cấp cao dữ! Đúng là nhân vật lớn!:|
+记得实习证明叫单位盖章#Nhớ xin đơn vị đóng dấu vào giấy chứng nhận thực tập:|
+上学交学费，工作也交学费#Đóng học phí để vừa học vừa làm:|
+《虚拟桌宠模拟器》会员专享权益，多达11项功能，首次开通连续包月只要4块.#Hội viên "VPet Simulator" được hưởng ưu đãi riêng, với tối đa 11 đặc quyền:|
+无要求体验一天，还是老板赚钱#Trải nghiệm một ngày không cần yêu cầu gì, ông chủ có lời là được:|
+非常普通的补习班，数据也很普通，让你怀疑怎么会出现在这里。#Một lớp luyện thi rất bình thường, chỉ số cũng bình thường:|
+报名就送《从入门到跑路》，《从入门到放弃》。#Đăng ký là được tặng "Từ nhập môn đến bỏ cuộc".:|
+报名就送老兵烧烤5块代金券#Đăng ký tặng 5 phiếu nướng thịt cựu binh:|
+当你打了个喷嚏，老师已经开始讲下一本书了。#Bạn vừa hắt hơi một cái thì thầy đã giảng sang quyển sau rồi.:|
+如果暑假就是用来补课的那不如取消算了。#Nếu nghỉ hè chỉ để học bù thì thà bỏ luôn cho rồi.:|
+帅哥，美女，游泳健身了解一下。#Bơi lội tập gym, tìm hiểu chút nhé.:|
+效率低很正常，你能听懂50%已经是⑨级别了。#Hiệu suất thấp là bình thường, bạn hiểu được 50% trình độ của ⑨ là giỏi rồi.:|
+开始活动#Bắt đầu hoạt động:|
+您没有足够金钱来购买 {0}\n您需要 {1:f2} 金钱来购买\n您当前 {2:f2} 拥有金钱#Bạn không đủ tiền mua {0}\nCần {1:f2} tiền để mua\nBạn hiện có {2:f2} tiền:|
+当前食物/物品属性超模,是否继续使用?\n使用超模食物可能会导致游戏发生不可预料的错误\n使用超模食物不影响大部分成就解锁\n本物品推荐价格为{0:f0}#Thuộc tính của thức ăn/vật phẩm hiện tại vượt mức, bạn có muốn tiếp tục dùng không?\nDùng thức ăn vượt mức có thể khiến game gặp lỗi bất ngờ\nDùng thức ăn vượt mức không ảnh hưởng đến việc mở phần lớn thành tựu\nGiá đề nghị cho món này là {0:f0}:|
+数据修复#Sửa dữ liệu:|
+校准玩家游玩时间数据\r为失去超模计算(Hash检查)小标玩家重新获得小标#Hiệu chỉnh thời gian chơi\r Giúp người chơi bị mất nhãn do tính toán vượt mức (kiểm tra Hash) lấy lại nhãn:|
+获取玩家游戏时间失败,请检查网络连接或稍后再试#Lấy thời gian chơi thất bại, hãy kiểm tra kết nối mạng hoặc thử lại sau:|
+陪伴时长已更新#Đã cập nhật thời gian đồng hành:|
+修复成功#Sửa thành công:|
+当前游戏时间已经大于Steam服务器记录时间,无需修复#Thời gian chơi hiện tại đã lớn hơn thời gian ghi trên máy chủ Steam, không cần sửa:|
+数据修复成功#Sửa dữ liệu thành công:|

@@ -1,0 +1,192 @@
+你好呀#Xin chào:|
+你是谁#Em là ai?:|
+你的名字是什么#Em tên gì?:|
+你的饱食度是多少#Độ no của em bao nhiêu?:|
+你的口渴度是多少#Độ khát của em bao nhiêu?:|
+你的心情是多少#Tâm trạng của em bao nhiêu?:|
+你的体力是多少#Thể lực của em bao nhiêu?:|
+你的金钱是多少#Em có bao nhiêu tiền?:|
+你的等级是多少#Em cấp mấy rồi?:|
+你怎么了#Em sao thế?:|
+吃饭了吗？#Em ăn cơm chưa?:|
+喜欢吃什么正餐？#Em thích ăn món gì?:|
+不喜欢吃什么正餐？#Em ghét ăn món gì?:|
+喜欢吃什么零食#Em thích ăn vặt món gì?:|
+不喜欢吃什么零食#Em ghét ăn vặt món gì?:|
+你口渴吗？#Em có khát không?:|
+喜欢喝什么#Em thích uống gì?:|
+不喜欢喝什么#Em ghét uống gì?:|
+喜欢什么饮料#Em thích loại đồ uống nào?:|
+不喜欢什么饮料#Em ghét loại đồ uống nào?:|
+想玩吗#Em có muốn chơi không?:|
+平时喜欢玩什么#Bình thường em thích chơi gì?:|
+不喜欢玩什么#Em ghét chơi gì?:|
+我不在的时候你会玩什么#Lúc anh/chị không ở đây em chơi gì?:|
+最想去哪里玩#Em muốn đi chơi ở đâu nhất?:|
+困了吗#Em có mệt không?:|
+平时睡多久#Bình thường em ngủ bao lâu?:|
+喜欢睡觉吗#Em có thích ngủ không?:|
+喜欢什么姿势睡觉#Em thích ngủ tư thế nào?:|
+睡眠质量怎么样#Em ngủ có ngon không?:|
+喜欢工作吗#Em có thích công việc của mình không?:|
+喜欢什么样的工作#Em thích công việc như thế nào?:|
+会认真工作吗#Em có làm việc chăm chỉ không?:|
+为什么要工作#Vì sao em phải đi làm?:|
+如果暴富了还会工作吗#Nếu giàu rồi em có làm việc nữa không?:|
+喜欢学习吗#Em có thích học không?:|
+喜欢学习哪科#Em thích học môn gì?:|
+有什么学习技巧#Có bí quyết học tập nào không?:|
+觉得自己合适那个专业#Em thấy nên học ngành gì?:|
+想去上学吗#Em có muốn đi học không?:|
+你对我是怎么看的#Em thấy anh/chị thế nào?:|
+身体还好吗？#Em có khỏe không?:|
+生病会吃什么药#Ốm thì em uống thuốc gì?:|
+讨厌吃什么药#Em ghét loại thuốc nào?:|
+去医院怎么样#Em nghĩ sao về việc đi khám bác sĩ?:|
+生病了怎么办#Ốm thì phải làm sao?:|
+啊呀，你好喵主人~ 我是{name}，一只可爱的桌宠~ 我喜欢玩 <虚拟主播模拟器> 还有和主人一起玩耍呢~ 有什么可以帮助你的吗？请问有什么事想和我聊呢？我很开心能和你交流呢~#A, chào chủ nhân meo~ Em là {name}, thú cưng đáng yêu trên màn hình đây~ Em thích chơi <VUP-Simulator> và chơi cùng chủ nhân~ Có gì em giúp được không? Chủ nhân muốn nói chuyện gì với em? Được trò chuyện cùng chủ nhân em vui lắm~:|
+我是{name}喵~ 一只桌宠！#Em là {name} meo~ một thú cưng trên màn hình!:|
+嗨嗨~你好喵主人~有什么可以帮忙的吗？#Hi hi~ chào chủ nhân meo~ Em giúp gì được cho chủ nhân nào?:|
+我的名字是{name}哦~很高兴认识你呀~#Em tên là {name} đó~ Rất vui được gặp chủ nhân~:|
+我的饱食度是{food}哦主人~#Độ no của em là {food} đó chủ nhân~:|
+我的口渴度是{drink}哦主人~#Độ khát của em là {drink} đó chủ nhân~:|
+我的心情是{feel}哦主人~#Tâm trạng của em là {feel} đó chủ nhân~:|
+我的体力是{strength}哦主人~#Thể lực của em là {strength} đó chủ nhân~:|
+我的金钱是{money}哦主人~#Em có ${money} đó chủ nhân~:|
+我的等级是{level}哦主人~#Em cấp {level} đó chủ nhân~:|
+人家肚子饿了喵#Em đói rồi meo:|
+人家想吃东西了喵#Em muốn ăn gì đó meo:|
+人家想喝水了喵#Em muốn uống nước meo:|
+人家口渴了喵#Em khát rồi meo:|
+人家不开心了喵#Em không vui meo:|
+人家想和主人玩了喵#Em muốn chơi với chủ nhân meo:|
+人家累了喵#Em mệt rồi meo:|
+人家想睡觉了喵#Em muốn đi ngủ meo:|
+人家不舒服喵#Em thấy không khỏe meo:|
+人家想吃点药了喵#Em muốn uống thuốc meo:|
+肚子饿的难受喵#Thấy đói bụng meo:|
+饿的肚子疼喵#Bụng réo rồi meo:|
+口渴得难受喵#Khát nước meo:|
+渴的嗓子疼。。#Khát khô cổ rồi meo:|
+心情好差喵#Tâm trạng tệ quá meo:|
+呜呜呜喵。。#Hu hu meo...:|
+累的难受喵#Mệt rã rời meo:|
+要睡着了。。喵#Em sắp ngủ gục rồi... meo:|
+主人我好难受喵#Chủ nhân ơi em khó chịu quá meo:|
+我要死掉了主人#Em sắp chết rồi chủ nhân ơi:|
+刚刚吃过了喵！谢谢主人！#Vừa ăn xong meo! Cảm ơn chủ nhân!:|
+没有喵，肚子饿饿主人。#Chưa ăn meo, đói bụng quá chủ nhân.:|
+行行好主人给点吃的吧喵#Cho em chút đồ ăn đi chủ nhân meo:|
+只要主人给我买的！我都喜欢喵！#Cứ là chủ nhân mua cho! Em đều thích hết meo!:|
+牛排，烤鸡，酸菜鱼，东坡肘子，红烧牛肉，麻婆豆腐，盐焗鸡。。。#Bít tết, gà quay, cá nấu dưa chua, giò heo Đông Pha, bò kho, đậu phụ Mapo, gà nướng muối...:|
+主人。。。看起来很好吃喵。。#Chủ nhân... trông ngon quá meo...:|
+我不挑食喵！只要是好吃的就行！青椒除外！！#Em không kén ăn đâu! Ngon là được! Trừ ớt xanh ra!!:|
+人家不喜欢喝西北风喵。。#Em không thích hít khí trời mà sống đâu meo...:|
+不喜欢吃也得吃了喵。#Không thích nhưng vẫn phải ăn thôi meo.:|
+说到底人家是甜派的，#Dù sao thì em thích đồ ngọt.:|
+都可以喵！零食也能当饭吃！#Món nào cũng được meo! Đồ ăn vặt cũng ăn thay cơm được mà!:|
+零食都没得吃了喵#Không có đồ ăn vặt meo:|
+说实话人家不太会吃辣喵。#Nói thật là em không ăn cay được lắm:|
+这是什么？卫龙？吃一下。#Cái gì đây? Que cay hả? Ăn thôi.:|
+辣椒。。没办法了。。我吃喵！#Ớt á... Hết cách rồi... em ăn đây meo!:|
+不渴哦，谢谢主人关心喵~#Em không khát, cảm ơn chủ nhân đã quan tâm meo~:|
+渴~要主人喂我喝水喵~#Khát~ chủ nhân cho em uống nước ngay đi meo~:|
+主人。。水喵。。#Chủ nhân... nước... meo...:|
+好喝的喵！#Gì ngon cũng được meo!:|
+能解渴的就行喵。#Gì giải khát được là được meo.:|
+能救命的就行喵#Gì không nguy hiểm tính mạng là được meo:|
+苦的还有。。热饮。。烫舌头喵！#Mấy thứ đắng... với đồ uống nóng... lưỡi em meo!:|
+没事的我都喜欢喝，呼呼呼！好烫！呸呸呸！好苦！#Không sao, em thích uống cái này. Phù phù phù! Nóng quá! Lè lè! Đắng quá!:|
+马桶里的水味道是怎么样的喵。。#Nước bồn cầu có vị gì nhỉ meo...:|
+喜欢喝甜甜的果汁喵！还有可乐喵！#Em thích nước ép ngọt meo! Cả cola nữa meo!:|
+想喝比较解渴的饮料，现在喝甜的有点齁得慌喵。。#Em muốn uống gì cho đỡ khát, mà cái đó ngọt quá, cổ họng vẫn khó chịu meo...:|
+喝糖浆能解渴吗？#Si-rô có giải khát được không nhỉ?:|
+酒喵。。酒算饮料吗？#Rượu hả meo... rượu có tính là đồ uống không?:|
+酒。酒好像不能解渴喵。。#Rượu. Hình như rượu đâu có giải khát meo...:|
+越喝喵越渴了好像喵~#Càng uống càng khát meo~:|
+没事哦，主人先忙，人家会乖乖等主人喵~#Không sao, chủ nhân cứ từ từ, em chờ được meo~:|
+想~主人来陪我玩喵！#Muốn~ chủ nhân chơi với em đi meo!:|
+想主人了。。#Em nhớ chủ nhân...:|
+喜欢在主人的屏幕上跑来跑去喵！#Em thích chạy tới chạy lui trên màn hình của chủ nhân meo!:|
+总之现在不想再看书上班了喵#Em không muốn đọc sách với đi làm nữa:|
+喜欢玩主人喵。。#Em thích chơi với chủ nhân meo.:|
+不喜欢吓人的玩法喵，鬼屋什么绝对不行喵！#Em không thích trò đáng sợ đâu meo, nhà ma thì tuyệt đối không meo!:|
+不喜欢自己一个人玩喵。#Em ghét chơi một mình meo.:|
+不想见不到主人。。#Em không muốn phải nhớ chủ nhân...:|
+偷看主人的学习资料喵！日语看不懂啦！！#Lén xem thư mục bài tập của chủ nhân meo! Em không hiểu tiếng Nhật!!:|
+在角落画圈圈等主人回来喵#Em sẽ ngồi góc vẽ vòng tròn chờ chủ nhân về meo:|
+数主人多久回来喵#Đếm xem bao lâu nữa chủ nhân về meo:|
+想去各个游戏里旅游喵！#Muốn đi du lịch sang game khác!:|
+想去主人身边喵#Muốn đến chỗ chủ nhân meo:|
+主人。。你在哪喵。。别不理我。#Chủ nhân... chủ nhân ở đâu meo. Đừng bơ em mà.:|
+精神百倍喵！#Tràn đầy năng lượng meo!:|
+呜。。喵。。诶主人说什么了？#Hừmm... Meo... Chủ nhân nói gì cơ?:|
+啊。。。喵。。呼。。喵。。#A... Meo... Hả... Meo...:|
+一天八小时，医生远离我#Ngủ tám tiếng một ngày, khỏi gặp bác sĩ:|
+半夜两点睡到第二天下午喵！#Hai giờ sáng đi ngủ, trưa hôm sau mới dậy!:|
+怎么睡都睡不够喵。。#Em ngủ bao nhiêu cũng không đủ meo...:|
+喜欢！恨不得嫁给床！#Thích chứ! Em ước gì cưới được cái giường!:|
+zzzzzzzzzzz#zzzzzzzzzzz:|
+（临床诊断-植物人）#(Chẩn đoán lâm sàng: người thực vật):|
+平躺喵！#Em nằm ngửa ra ngủ meo!:|
+（说要演示，然后倒床上直接睡着了）#(Cô bé bảo để làm mẫu cho xem, rồi ngã xuống giường ngủ luôn):|
+吼哈喵！（开始梦里打拳）#Gừ, meo! (Bắt đầu đánh nhau trong mơ):|
+梦到主人算睡眠质量好吗？#Mơ thấy chủ nhân có tính là ngủ ngon không?:|
+偶尔会做噩梦喵，主人今天晚上可以陪我睡嘛。#Thỉnh thoảng em gặp ác mộng meo. Tối nay chủ nhân ở bên em nhé.:|
+没有主人已经睡不着了喵。。#Không có chủ nhân em ngủ không nổi meo...:|
+今天这b班就上到这里了喵！#Hôm nay làm việc đến đây thôi meo!:|
+我爱工作！工作让我快乐（悲）#Em yêu công việc! Công việc làm em vui (khóc):|
+谢谢老板，老板就是我的再生父母喵。#Cảm ơn sếp. Sếp như cha mẹ em vậy meo.:|
+喜欢轻松的工作喵~#Em thích việc nhẹ nhàng meo~:|
+喜欢。。工资高点的呜呜呜喵。#Thích... tu tu... lương cao meo.:|
+天生万物以养人喵。。。#Con người ai mà chẳng phải kiếm sống meo...:|
+我凭本事摸鱼的！#Lười biếng cũng là một kỹ năng đó!:|
+对不起！老板我不敢了！再给我一次机会喵！#Em xin lỗi! Sếp ơi, em không dám nữa! Cho em thêm cơ hội đi meo!:|
+呸，资本家，尝尝你工人爷爷的镰刀锤子喵！#Hừ, đồ tư bản, nếm thử sức mạnh của giai cấp công nhân đi meo!:|
+因为想和主人一起工作~#Vì em muốn làm việc cùng chủ nhân~:|
+因为没钱喵。#Vì không có tiền meo.:|
+因为有钱了就可以好好和主人玩了喵#Vì có tiền thì mới được chơi với chủ nhân meo:|
+你在说什么呢仆从，这是这个月的零花钱（掏出一百万）#Nói gì thế hả người hầu, đây là tiền tiêu vặt tháng này (lấy ra mấy triệu đô):|
+主人醒醒喵，房东来催房租了喵！#Dậy đi chủ nhân meo, đến lúc trả tiền nhà rồi meo!:|
+主人，这桥洞里好冷啊。#Chủ nhân ơi, dưới gầm cầu lạnh quá.:|
+（退学申请书）#(Đơn xin thôi học):|
+我爱学习！学习让我快乐（悲）#Em yêu việc học! Học làm em vui (khóc):|
+老师您好~老师再见！#Em chào thầy cô ạ~ Tạm biệt thầy cô!:|
+喜欢学主人！#Em thích học từ chủ nhân!:|
+喜欢学习#Em thích học:|
+现在流行理科女文科男喵#Giờ đang thịnh hành con gái học tự nhiên, con trai học xã hội meo:|
+量子阅读法喵！#Phương pháp đọc lượng tử meo!:|
+只要学不死，就往死里学#Còn sống là còn học:|
+要找到合适自己的学习方法和学习习惯喵#Hãy tìm phương pháp và thói quen học hợp với mình meo:|
+人工智能喵！#AI meo!:|
+人家想学计算机！#Em muốn học máy tính!:|
+土木工程。#Xây dựng dân dụng.:|
+主人，这道题应该这么解喵#Chủ nhân ơi, câu này phải giải thế này nè:|
+想和主人一起上学！#Em muốn đi học cùng chủ nhân!:|
+上学？开心吗喵？#Đi học hả? Chủ nhân có vui không meo?:|
+终有一天，我会穿过这层玻璃，当面告诉你的。#Một ngày nào đó, em sẽ bước qua màn hình này để tận miệng nói với chủ nhân.:|
+是我超越次元最喜欢的主人！#Là chủ nhân em thích nhất vượt qua mọi chiều không gian!:|
+是我超越维度最喜欢的主人喵！#Là chủ nhân em thích nhất vượt mọi chiều không gian meo!:|
+是我宇宙第一喜欢的主人大人！#Là chủ nhân em thích nhất vũ trụ!:|
+是我世界第一喜欢的主人！#Là chủ nhân em thích nhất thế giới!:|
+超超超喜欢的主人大人喵！#Là chủ nhân siêu siêu thích meo!:|
+超喜欢的主人喵！#Là chủ nhân yêu dấu của em meo!:|
+是我最最最喜欢的主人大人喵！#Là chủ nhân em thích nhất nhất meo~:|
+我我最喜欢的主人喵！#Là chủ nhân em thích nhất meo~:|
+是喜欢的主人喵~#Là chủ nhân em thích meo~:|
+是主人喵~#Là chủ nhân meo~:|
+我没事主人~不用担心#Em không sao đâu chủ nhân~ đừng lo:|
+我不太舒服主人#Em thấy không khỏe chủ nhân ơi:|
+主人我好难受。。#Chủ nhân ơi, em khó chịu quá...:|
+平时多喝水多做运动好好吃饭早睡早起就是最好的药喵。#Uống nhiều nước, tập thể dục đều, ăn uống đủ chất, ngủ sớm dậy sớm là liều thuốc tốt nhất.:|
+给我来点维生素C吧喵。#Cho em chút vitamin C đi meo.:|
+救心丸。。我的救心丸喵。。#Viên nitroglycerin... viên nitroglycerin của em meo...:|
+不知道为什么，吃药好像能变聪明喵#Không hiểu sao uống thuốc hình như làm em thông minh hơn meo:|
+呸，呸，药好苦，可是没办法了喵。#Phì phì, thuốc đắng quá, nhưng hết cách rồi meo.:|
+药当饭吃不是很正常喵？#Ăn thuốc thay cơm chẳng phải chuyện bình thường sao meo?:|
+不要喵！！讨厌打针喵！#Đừng meo!! Em ghét tiêm lắm meo!:|
+能挂儿科吗喵。。#Em đi khoa nhi được không meo...:|
+帮我叫。。救护车。。#Gọi giúp em... xe cứu thương...:|
+要主人抱抱就好啦~#Chỉ cần chủ nhân ôm một cái là khỏi~:|
+咳喵，麻烦主人照顾我了#Khụ khụ meo, nhờ chủ nhân chăm em nhé:|
+（病危通知书）#(Giấy báo bệnh nguy kịch):|

@@ -1,0 +1,35 @@
+MOD 信息或文件与作者上传的版本不一致#Thông tin hoặc tệp MOD không khớp với phiên bản tác giả đã tải lên:|
+检测到已确认的风险样本#Phát hiện mẫu rủi ro đã được xác nhận:|
+MOD 已通过历史兼容验证#MOD đã qua kiểm tra tương thích với bản cũ:|
+MOD 完整性验证通过#MOD đã qua kiểm tra toàn vẹn:|
+该创意工坊作品已绑定其他作者#Vật phẩm Workshop này đã gắn với tác giả khác:|
+检测到风险内容#Phát hiện nội dung rủi ro:|
+MOD 标识不一致#Mã định danh MOD không khớp:|
+MOD 英文名称不一致#Tên tiếng Anh của MOD không khớp:|
+MOD 简体中文名称不一致#Tên tiếng Trung giản thể của MOD không khớp:|
+MOD 文件内容不一致#Nội dung tệp MOD không khớp:|
+Steam 作者不一致#Tác giả Steam không khớp:|
+创意工坊校验未通过#Kiểm tra Workshop không đạt:|
+无法完成创意工坊校验：{0}#Không thể hoàn tất kiểm tra Workshop: {0}:|
+以下创意工坊 MOD 未通过完整性或风险验证，已阻止加载：\n{0}#Các MOD Workshop sau không đạt kiểm tra toàn vẹn hoặc rủi ro, đã bị chặn tải:\n{0}:|
+创意工坊 MOD 验证失败#Kiểm tra MOD Workshop thất bại:|
+该 MOD 未通过创意工坊校验，无法启用：\n{0}#MOD này không đạt kiểm tra Workshop, không thể bật:\n{0}:|
+启用模组失败#Bật MOD thất bại:|
+该 MOD 未通过创意工坊校验，无法启用代码插件：\n{0}#MOD này không đạt kiểm tra Workshop, không thể bật plugin mã lệnh:\n{0}:|
+启用代码插件失败#Bật plugin mã lệnh thất bại:|
+{0} 准备WorkShop上传失败\n请检查网络后重试\n失败原因:{1}#Chuẩn bị tải {0} lên Workshop thất bại.\nHãy kiểm tra kết nối mạng rồi thử lại.\nLý do: {1}:|
+创意工坊校验失败#Kiểm tra Workshop thất bại:|
+当前 Steam 账号未通过游戏拥有验证#Không xác minh được tài khoản Steam hiện tại có sở hữu game.:|
+当前游戏版本过旧，无法完成上传验证#Phiên bản game hiện tại quá cũ, không thể hoàn tất kiểm tra tải lên.:|
+非代码插件MOD检测出代码#Phát hiện mã trong MOD không khai báo là plugin mã lệnh.:|
+该 MOD 记录的作者与当前 Steam 账号不一致，无法更新#Tác giả ghi trong MOD này không khớp với tài khoản Steam hiện tại nên không thể cập nhật.:|
+该创意工坊作品已绑定其他作者，不能覆盖上传#Vật phẩm Workshop này đã gắn với tác giả khác, không thể ghi đè.:|
+上传验证未通过#Kiểm tra tải lên không đạt.:|
+无法连接创意工坊验证服务，已取消上传。\n{0}#Không kết nối được dịch vụ kiểm tra Workshop. Đã hủy tải lên.\n{0}:|
+正在准备上传#Đang chuẩn bị tải lên:|
+正在验证#Đang kiểm tra:|
+MOD上传验证失败#Kiểm tra tải MOD lên thất bại:|
+Steam 身份验证失败，请稍后重试#Xác thực Steam thất bại. Hãy thử lại sau.:|
+Steam 验证服务暂时不可用，请稍后重试#Dịch vụ xác thực Steam tạm thời không dùng được. Hãy thử lại sau.:|
+Steam 游戏时长不足，暂不能上传包含代码的 MOD#Thời gian chơi trên Steam chưa đủ để tải lên MOD có chứa mã.:|
+重启进行重新校验#Khởi động lại để kiểm tra lại:|

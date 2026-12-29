@@ -1,0 +1,7 @@
+由于操作系统的设计，通过我们软件启动的程序可能会在任务管理器中归类为我们软件的子进程，这可能导致CPU/内存占用显示较高#Do thiết kế của hệ điều hành, các chương trình được mở từ phần mềm này có thể bị tính là tiến trình con của nó trong trình quản lý tác vụ, khiến mức dùng CPU/bộ nhớ hiển thị cao hơn thực tế.:|
+关于CPU/内存占用显示较高的一次性提示#Thông báo một lần về mức dùng CPU/bộ nhớ hiển thị cao:|
+尝试加载动画和生成缓存\n该步骤可能会耗时比较长\n请耐心等待#Đang thử tải hoạt ảnh và tạo bộ nhớ đệm\nBước này có thể mất nhiều thời gian\nXin hãy kiên nhẫn chờ:|
+检测到经验值超过 9,223,372,036 导致算数溢出\n已经自动回正#Phát hiện kinh nghiệm vượt 9,223,372,036 gây tràn số\nĐã tự động sửa:|
+检测到金钱超过 9,223,372,036 导致算数溢出\n已经自动回正#Phát hiện tiền vượt 9,223,372,036 gây tràn số\nĐã tự động sửa:|
+数据溢出警告#Cảnh báo tràn dữ liệu:|
+缓存清理完成#Đã xóa bộ nhớ đệm:|

@@ -1,0 +1,138 @@
+当前不生效#Hiện chưa có hiệu lực:|
+生活状态#Trạng thái sống:|
+增益#Hiệu ứng tốt:|
+减益#Hiệu ứng xấu:|
+特殊#Đặc biệt:|
+暂无 Buff#Chưa có hiệu ứng:|
+增减益：{0}#Hiệu ứng: {0}:|
+未命名效果#Hiệu ứng chưa đặt tên:|
+来源：{0}#Nguồn: {0}:|
+未知来源#Nguồn không rõ:|
+适用活动：{0}#Hoạt động áp dụng: {0}:|
+体力消耗倍率#Hệ số tiêu hao thể lực:|
+物品体力收益倍率#Hệ số thể lực nhận từ vật phẩm:|
+体力变化倍率#Hệ số thay đổi thể lực:|
+物品饱腹度收益倍率#Hệ số độ no nhận từ vật phẩm:|
+饱腹度变化倍率#Hệ số thay đổi độ no:|
+物品口渴值收益倍率#Hệ số độ khát nhận từ vật phẩm:|
+口渴值变化倍率#Hệ số thay đổi độ khát:|
+物品心情收益倍率#Hệ số tâm trạng nhận từ vật phẩm:|
+心情变化倍率#Hệ số thay đổi tâm trạng:|
+物品健康收益倍率#Hệ số sức khỏe nhận từ vật phẩm:|
+健康变化倍率#Hệ số thay đổi sức khỏe:|
+金钱收益倍率#Hệ số nhận tiền:|
+物品经验收益倍率#Hệ số kinh nghiệm nhận từ vật phẩm:|
+经验变化倍率#Hệ số thay đổi kinh nghiệm:|
+物品好感度收益倍率#Hệ số thân thiết nhận từ vật phẩm:|
+好感度变化倍率#Hệ số thay đổi độ thân thiết:|
+工作金钱收益倍率#Hệ số tiền từ công việc:|
+学习经验收益倍率#Hệ số kinh nghiệm từ học tập:|
+娱乐经验收益倍率#Hệ số kinh nghiệm từ giải trí:|
+工作／学习／娱乐收益倍率#Hệ số thu được từ làm việc/học/giải trí:|
+体力／饱腹度／口渴值上限#Giới hạn thể lực / độ no / độ khát:|
+心情上限#Giới hạn tâm trạng:|
+全部({0})#Tất cả ({0}):|
+增益({0})#Tốt ({0}):|
+减益({0})#Xấu ({0}):|
+特殊({0})#Đặc biệt ({0}):|
+当前：{0}#Hiện tại: {0}:|
+永久#Vĩnh viễn:|
+{0}天{1}小时#{0} ngày {1} giờ:|
+{0}小时{1}分#{0} giờ {1} phút:|
+{0}分{1}秒#{0} phút {1} giây:|
+{0}秒#{0} giây:|
+无活动#Không có hoạt động:|
+所有活动#Mọi hoạt động:|
+空闲#Rảnh rỗi:|
+娱乐#Giải trí:|
+旅行#Du lịch:|
+其他#Khác:|
+使用物品#Dùng vật phẩm:|
+日程表开启期间#Khi thời gian biểu đang chạy:|
+日程表开启期间的{0}#{0} khi thời gian biểu đang chạy:|
+工作中介抽成#Hoa hồng môi giới việc làm:|
+培训机构学习效率#Hiệu suất học của trung tâm đào tạo:|
+{0} 当前状态很好! 工作／学习／娱乐效率提升{1}%#{0} đang có trạng thái tốt! Hiệu suất làm việc/học/giải trí tăng {1}%:|
+{0} 当前状态不佳, 工作／学习／娱乐效率降低{1}%#{0} đang có trạng thái kém! Hiệu suất làm việc/học/giải trí giảm {1}%:|
+状态效率#Hiệu suất theo trạng thái:|
+当前状态#Trạng thái hiện tại:|
+效果#Tác dụng:|
+持续#Thời lượng:|
+刷新列表#Làm mới danh sách:|
+尝试启动桌宠#Thử khởi động VPet:|
+流式说话测试#Thử nói theo luồng:|
+体力获取倍率#Hệ số nhận thể lực:|
+饱腹度获取倍率#Hệ số nhận độ no:|
+口渴值获取倍率#Hệ số nhận độ khát:|
+心情获取倍率#Hệ số nhận tâm trạng:|
+健康获取倍率#Hệ số nhận sức khỏe:|
+饱腹度消耗倍率#Hệ số tiêu hao độ no:|
+口渴值消耗倍率#Hệ số tiêu hao độ khát:|
+心情消耗倍率#Hệ số tiêu hao tâm trạng:|
+健康消耗倍率#Hệ số tiêu hao sức khỏe:|
+经验获取倍率#Hệ số nhận kinh nghiệm:|
+好感度获取倍率#Hệ số nhận độ thân thiết:|
+宠物名称#Tên thú cưng:|
+前往 翻译贡献#Mở trang đóng góp bản dịch:|
+MOD 目录不存在，可能已被删除或取消订阅。#Thư mục MOD không tồn tại, có thể đã bị xóa hoặc hủy đăng ký.:|
+打开 MOD 目录失败#Mở thư mục MOD thất bại:|
+出售#Bán:|
+缺少前置模组#Thiếu MOD cần có trước:|
+缺少必需前置模组：{0}#Thiếu MOD bắt buộc cần có trước: {0}:|
+需要启用以下任一前置模组：{0}#Cần bật ít nhất một trong các MOD sau trước: {0}:|
+模组 {0} 未加载\n{1}#MOD {0} chưa được tải\n{1}:|
+食用#Ăn:|
+饮用#Uống:|
+服用#Uống thuốc:|
+赠送#Tặng:|
+购买物品已放入背包#Món đã mua được cho vào ba lô:|
+让宠物自己吃物品栏的东西#Cho thú cưng tự ăn đồ trong kho:|
+让宠物自己使用物品栏的礼物#Cho thú cưng tự dùng quà trong kho:|
+当宠物口渴、饥饿或不开心的时候会自己吃物品栏里的食物#Khi đói, khát hoặc không vui, thú cưng sẽ tự ăn đồ trong kho:|
+当宠物不开心的时候会自己使用物品栏里的礼物#Khi không vui, thú cưng sẽ tự dùng quà trong kho:|
+出售 {0} x{1} 成功，获得 $ {2:f2}#Đã bán {0} x{1} được $ {2:f2}:|
+al_take_autoitem#{name} đã dùng {0} x {1} từ ba lô:|
+子分类#Loại phụ:|
+Item_Food_Meal#Món chính:|
+Item_Food_Snack#Đồ ăn vặt:|
+Item_Food_Drink#Đồ uống:|
+Item_Food_Functional#Chức năng:|
+Item_Food_Drug#Thuốc:|
+Item_Food_Gift#Quà tặng:|
+Item_Food_Other#Khác:|
+更好买购买#Mua trên BetterBuy:|
+前往更好买购买物品#Đến BetterBuy để mua vật phẩm:|
+总览#Tổng quan:|
+当前无生效修改#Chưa có hệ số nào có hiệu lực:|
+刷新#Làm mới:|
+备份#Sao lưu:|
+Steam云#Steam Cloud:|
+Steam云备份存档, 跟随Steam账号保存#Bản sao lưu Steam Cloud, đồng bộ theo tài khoản Steam của bạn:|
+Steam云存档文件不存在,请刷新后重试#Bản lưu Steam Cloud không tồn tại. Hãy làm mới rồi thử lại:|
+加载失败#Tải thất bại:|
+读取Steam云存档失败,请稍后重试#Đọc bản lưu Steam Cloud thất bại. Hãy thử lại sau:|
+存档文件不存在,请刷新后重试#Tệp lưu không tồn tại. Hãy làm mới rồi thử lại:|
+存档名称:{0}\n保存时间:{1}\n存档等级:{2}\n存档金钱:{3}\nHashCheck:{4}\n是否加载该备份存档? 当前游戏数据会丢失#Tên bản lưu: {0}\nThời gian lưu: {1}\nCấp: {2}\nTiền: {3}\nHashCheck: {4}\nTải bản sao lưu này? Dữ liệu game hiện tại sẽ mất:|
+加载成功#Tải thành công:|
+已选择#Đã chọn:|
+确认#Xác nhận:|
+确定#OK:|
+选择物品#Chọn vật phẩm:|
+未找到该固定ID,请检查输入#Không tìm thấy ID cố định. Hãy kiểm tra lại:|
+这个玩具好像不能玩耍呢#Món đồ chơi này hình như không chơi được:|
+存档不一致提示#Thông báo bản lưu không khớp:|
+动画加载错误,请尝试以下解决方法修复问题:\n	1. 删除游戏根目录`Cache`文件夹\n	2. 删除游戏根目录`mod\0000_core\pet`文件夹,并在Steam验证游戏完整性#Lỗi tải hoạt ảnh. Hãy thử sửa theo các bước sau:\n/tab1. Xóa thư mục `Cache` trong thư mục gốc của game\n/tab2. Xóa thư mục `mod\0000_core\pet` trong thư mục gốc của game, rồi xác minh tính toàn vẹn của tệp game trên Steam:|
+生日蛋糕提问!#Đố vui bánh sinh nhật!:|
+双份蛋糕#Bánh nhân đôi:|
+答对啦! 奖励双份蛋糕!#Trả lời đúng! Phần thưởng: bánh nhân đôi!:|
+自动选择窗口#Tự chọn cửa sổ:|
+和大家说#Nói với mọi người:|
+经测试,除正式版均无创意工坊权限,此功能仅作为展示#Theo kiểm tra, chỉ bản chính thức có quyền dùng Steam Workshop. Tính năng này chỉ để trưng bày:|
+特殊版无法上传创意工坊#Bản đặc biệt không thể tải lên Steam Workshop:|
+在所有工作区显示桌宠和访客#Hiện VPet và khách trên mọi không gian làm việc:|
+原生 Wayland 实验模式：长按提起后拖动。不支持自动走动、贴边、位置恢复和程序置顶；跨工作区显示请在桌面窗口菜单中设置。#Chế độ thử nghiệm Wayland gốc: nhấn giữ để nhấc lên và kéo. Không hỗ trợ tự đi lại, bám mép, khôi phục vị trí và luôn ở trên cùng. Muốn hiện trên mọi không gian làm việc, hãy đặt trong menu cửa sổ của desktop.:|
+工作区#Không gian làm việc:|
+重启后可用#Dùng được sau khi khởi động lại:|
+插件文件名冲突：{0} 与已加载的 {1} 同名。#Trùng tên tệp plugin: {0} cùng tên với {1} đã được tải.:|
+{0} 仅支持 Windows 版桌宠。#{0} chỉ hỗ trợ bản VPet trên Windows.:|
+{0} 读取失败，已使用默认设置。错误信息： {1}#Không đọc được {0}, đã dùng cài đặt mặc định. Lỗi: {1}:|

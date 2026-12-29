@@ -1,0 +1,18 @@
+al_stream_invite_other#Bạn {0} mời {hostname} chơi game.:|
+al_stream_invite_vpet#Nhận được lời mời làm khách từ {0}.:|
+al_take_autofood#{name} tự mua thức ăn: {0} x {1}:|
+al_take_autodrink#{name} tự mua đồ uống: {0} x {1}:|
+al_take_autofeel#{name} tự mua quà: {0} x {1}:|
+al_take_friend#Một người bạn đã mua {0} x {1} cho {name}.:|
+al_take_betterbuy#{hostname} đã mua {0} x {1} cho {name}.:|
+al_work_start#{name} bắt đầu {0}.:|
+al_work_end#{name} đã xong {0}. Tổng thời gian: {2} phút:|
+al_photo_unlock#Đã mở khóa ảnh: {0}:|
+i_schedulenote#Sau khi ký với đơn vị làm việc/học tập tương ứng, bạn có thể tự chọn việc/môn học muốn hoàn thành trong bảng công việc/học tập.\nSắp xếp thời gian hợp lý rồi nhấn bắt đầu, Lolis sẽ hoàn thành đúng giờ dưới sự nhắc nhở của đơn vị đó:|
+al_petsay#{name} nói: {0}:|
+al_hostsay#{hostname} nói: {0}:|
+al_take_item#{hostname} đã dùng {0} cho {name}.:|
+al_console#Bảng điều khiển: {0}:|
+al_touch_head#{hostname} đã xoa đầu {name}.:|
+al_touch_body#{hostname} đã chạm vào người {name}.:|
+al_pinch#{hostname} đã véo má {name}.:|

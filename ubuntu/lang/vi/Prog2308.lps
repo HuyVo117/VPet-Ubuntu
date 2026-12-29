@@ -1,0 +1,34 @@
+创意工坊物品无法进行上传,请移动到mod文件夹后重试#Không thể tải lên vật phẩm của Workshop, hãy chuyển nó vào thư mục `mod` rồi thử lại.:|
+由于修改游戏数据导致数据溢出,存档可能会出错\n开发者提醒您请不要使用过于超模的MOD#Do dữ liệu game đã được sửa vì tràn số, bản lưu có thể bị sai\nNhà phát triển nhắc bạn đừng dùng MOD vượt mức quá nhiều.:|
+玩耍#Chơi:|
+研究#Nghiên cứu:|
+玩游戏#Chơi game:|
+保存游戏#Lưu game:|
+手动保存桌宠存档,就算不手动保存,桌宠也会在退出的时候自动保存#Lưu bản lưu thú cưng thủ công. Dù bạn không lưu thủ công, thú cưng vẫn tự lưu khi thoát.:|
+保存成功#Lưu thành công:|
+模组 {0} 插件损坏\n虚拟桌宠模拟器未能成功加载该插件\n请联系MOD作者修复该问题#Plugin mã lệnh của mô-đun {0} bị hỏng\nVPet-Simulator không tải được plugin này\nHãy liên hệ tác giả MOD để sửa:|
+缓存被其他软件删除,游戏无法继续运行\n请重启游戏重新生成缓存#Bộ nhớ đệm đã bị phần mềm khác xóa, game không thể chạy tiếp\nHãy khởi động lại game để tạo lại bộ nhớ đệm.:|
+游戏内存不足,请修改设置中渲染分辨率以便降低内存使用#Game không đủ bộ nhớ, hãy giảm độ phân giải hiển thị trong cài đặt để bớt tốn bộ nhớ.:|
+没有可以说的话#Không có gì để nói:|
+下次刷新剩余时间: {0:f1}分钟#Thời gian đến lần làm mới tiếp theo: {0:f1} phút:|
+使用桌宠选项式\r聊天功能#Dùng kiểu lựa chọn\rđể trò chuyện:|
+支持MOD与创意工坊添加聊天内容#Hỗ trợ thêm nội dung trò chuyện bằng MOD và Workshop:|
+按经验值#KN:|
+删错误#Sửa lỗi:|
+余额不足100，无法开启自动购买#Số dư dưới 100, không thể bật tự mua:|
+让宠物自己买东西吃#Cho thú cưng tự mua đồ:|
+当宠物口渴或者饥饿的时候会自己买东西吃\r请注意,宠物可能会乱花钱和吃错误的东西\r额外加收20%外卖运送费用#Khi khát hoặc đói, thú cưng sẽ tự mua đồ ăn\rLưu ý: thú cưng có thể tiêu tiền lung tung và ăn nhầm đồ\rPhụ thu 20% phí giao đồ ăn:|
+清屏#Dọn màn hình:|
+游戏操作#Thao tác game:|
+自动超模MOD优化#Tự tối ưu MOD vượt mức:|
+对于超模内容,游戏会自动计算合理价格\r如果未使用任何超模数据,数据菜单栏将会显示图标方便您进行炫耀数据#Với nội dung vượt mức, game sẽ tự tính giá hợp lý\rNếu không dùng dữ liệu vượt mức, bảng dữ liệu sẽ hiện biểu tượng để bạn khoe.:|
+自动计算合理价格#Tự tính giá hợp lý:|
+该选项重启后生效#Mục này có hiệu lực sau khi khởi động lại:|
+超模食物/物品使用提醒#Nhắc khi dùng thức ăn/vật phẩm vượt mức:|
+当前工作数据属性超模,是否继续工作?\n超模工作可能会导致游戏发生不可预料的错误\n超模工作不影响大部分成就解锁\n可以在设置中开启自动计算自动为工作设置合理数值#Thuộc tính của công việc hiện tại vượt mức, bạn có muốn tiếp tục làm không?\nCông việc vượt mức có thể khiến game gặp lỗi bất ngờ\nCông việc vượt mức không ảnh hưởng đến việc mở phần lớn thành tựu\nBạn có thể bật tính tự động trong cài đặt để tự đặt chỉ số công việc hợp lý:|
+超模工作提醒#Nhắc khi làm công việc vượt mức:|
+是没有修改过存档/使用超模MOD的玩家专属标志#Biểu tượng riêng cho người chơi không sửa bản lưu/không dùng MOD vượt mức:|
+重新开始#Chơi lại từ đầu:|
+重新开始新游戏,重置统计等信息\r对于想要获得脱离超模从而获得成就非常有帮助#Bắt đầu game mới, đặt lại thống kê và các thông tin khác\rRất hữu ích cho người muốn thoát trạng thái vượt mức và lấy thành tựu.:|
+是否重置游戏数据重新开始?#Đặt lại dữ liệu game để chơi lại từ đầu?:|
+重置成功#Đặt lại thành công:|

@@ -1,0 +1,118 @@
+VPET 设置编辑器#Trình chỉnh cài đặt VPET:|
+打开文件#Mở tệp:|
+从资源管理器打开文件#Mở tệp từ trình quản lý tệp:|
+重置#Đặt lại:|
+全部保存#Lưu tất cả:|
+Mod管理#Quản lý MOD:|
+保存为退出位置#Lưu làm vị trí lúc thoát:|
+设为当前位置#Đặt là vị trí hiện tại:|
+设为当前窗口左上角顶点坐标的位置#Đặt theo tọa độ góc trên bên trái hiện tại của cửa sổ.:|
+每次间隔#Khoảng cách:|
+备份设置#Cài đặt sao lưu:|
+桌宠设置#Cài đặt VPet:|
+桌宠状态#Trạng thái VPet:|
+启用桌宠状态#Bật trạng thái VPet:|
+分钟左右主动进行一次互动 (走路发呆爬墙等) #Khoảng mỗi phút chủ động tương tác một lần (đi lại, ngẩn người, leo tường...) :|
+清空全部#Xóa sạch:|
+搜索名称#Tìm theo tên:|
+链接#Liên kết:|
+每周期一次#Mỗi chu kỳ một lần:|
+搜索模组#Tìm mô-đun:|
+清除失效模组#Dọn mô-đun không hợp lệ:|
+清除全部模组#Dọn tất cả mô-đun:|
+模组名称:#Tên mô-đun::|
+作者:#Tác giả::|
+模组版本:#Phiên bản mô-đun::|
+游戏版本:#Phiên bản game::|
+模组路径:#Đường dẫn mô-đun::|
+启用模组#Bật mô-đun:|
+启用模组代码#Bật mã của mô-đun:|
+打开所在文件夹#Mở thư mục:|
+打开创意工坊页面#Mở trang Workshop:|
+VPET 存档查看器#Trình xem bản lưu VPET:|
+搜索存档#Tìm bản lưu:|
+保存时间#Thời gian lưu:|
+游玩时长#Thời gian chơi:|
+数据#Dữ liệu:|
+保存日期#Ngày lưu:|
+模式#Chế độ:|
+等级#Cấp:|
+哈希检查#Kiểm tra Hash:|
+值#Giá trị:|
+VPET 问题解决工具#Công cụ xử lý sự cố VPET:|
+打开设置编辑器#Mở trình chỉnh cài đặt:|
+打开存档查看器#Mở trình xem bản lưu:|
+打开翻译文本#Mở văn bản dịch:|
+全部重置#Đặt lại tất cả:|
+哈希#Hash:|
+第一次启动桌宠打不开?#Lần đầu không mở được thú cưng?:|
+想打开桌宠本体?#Muốn mở chính thú cưng?:|
+路径:"{0}" 异常:"{1}"#Đường dẫn: "{0}" Lỗi: "{1}":|
+修改#Sửa:|
+最小值#Tối thiểu:|
+最大值#Tối đa:|
+确定清除全部模组吗#Xóa tất cả MOD khỏi cài đặt?:|
+确定清除全部失效模组吗#Xóa tất cả MOD không hợp lệ khỏi cài đặt?:|
+未找到模组\n路径: {0}#Không tìm thấy MOD.\nĐường dẫn: {0}:|
+确定重置为默认设置吗\n名称: {0}\n路径: {1}#Đặt lại về cài đặt mặc định?\nTên: {0}\nĐường dẫn: {1}:|
+确定重置全部设置吗#Đặt lại tất cả cài đặt về mặc định?:|
+设置载入失败\n[是]: 强制载入并重置	[否]: 取消载入\n名称: {0}\n路径: {1}\n异常: {2}#Tải cài đặt thất bại.\n[Có]: Buộc tải và đặt lại/tab[Không]: Hủy tải\nTên: {0}\nĐường dẫn: {1}\nLỗi: {2}:|
+提示#Thông báo:|
+对于超模内容,游戏会自动计算合理价格.\r如果未使用任何超模数据,数据菜单栏将会显示图标方便您进行炫耀数据.#Với nội dung vượt mức, game sẽ tự tính giá hợp lý.\rNếu bản lưu không có dữ liệu vượt mức/com một biểu tượng sẽ hiện trong bảng chỉ số để bạn khoe thành tích.:|
+发送诊断数据:\r发送游戏存档, 包括饱腹,状态等各种游戏内数据. 可能会包括该游戏内存和CPU使用情况#Gửi dữ liệu chẩn đoán:\rGửi bản lưu game/com gồm độ no/com trạng thái/com và các dữ liệu khác trong game. Có thể kèm mức dùng bộ nhớ và CPU của game.:|
+不发送诊断数据:\r适用于启用修改器,修改过游戏数据等不符合分析数据条件. 或不希望提供游戏数据的玩家#Không gửi dữ liệu chẩn đoán:\rDành cho người chơi dùng công cụ sửa hoặc đã chỉnh dữ liệu game/com hoặc không muốn chia sẻ dữ liệu game.:|
+反馈频率(每周期)#Tần suất phản hồi (mỗi chu kỳ):|
+语言#Ngôn ngữ:|
+外部消息框#Cửa sổ tin nhắn bên ngoài:|
+在任务切换器中和Alt+Tab中隐藏窗口#Ẩn cửa sổ khỏi trình chuyển tác vụ và Alt+Tab:|
+缩放#Thu phóng:|
+解锁缩放限制,支持更大缩放倍率#Bỏ giới hạn thu phóng để đặt kích thước lớn hơn:|
+启动#Khởi động:|
+设定#Đặt:|
+主题与动画#Giao diện và hoạt ảnh:|
+设置主题#Chọn giao diện:|
+桌宠动画#Hoạt ảnh thú cưng:|
+桌宠透明度#Độ trong suốt của thú cưng:|
+启用数据计算#Bật thay đổi chỉ số:|
+关闭数据计算时桌宠显示的状态#Trạng thái hiển thị của thú cưng khi tắt thay đổi chỉ số:|
+固定桌宠状态#Trạng thái cố định:|
+长按间隔(毫秒)#Thời gian nhấn giữ (ms):|
+计算间隔(秒)#Khoảng cách cập nhật (giây):|
+互动周期(秒)#Chu kỳ tương tác (giây):|
+启动窗口切换，桌宠将能自动切换窗口#Cho thú cưng tự di chuyển giữa các cửa sổ:|
+自动切换窗口#Tự chuyển cửa sổ:|
+启用桌宠智能移动#Bật di chuyển thông minh:|
+智能移动时间间隔#Khoảng cách di chuyển thông minh:|
+状态#Trạng thái:|
+存档文件#Tệp lưu:|
+搜索文件#Tìm tệp:|
+当前设置未保存, 是否保存#Cài đặt hiện tại có thay đổi chưa lưu. Bạn có muốn lưu không?:|
+自动保存频率(分钟)#Khoảng cách tự lưu (phút):|
+清理#Xóa:|
+清理缓存的动画，声音文件#Xóa bộ nhớ đệm hoạt ảnh và âm thanh:|
+使用桌宠选项式聊天功能#Trò chuyện với thú cưng bằng cách chọn câu:|
+聊天接口#API trò chuyện:|
+SubSettingModelType_Graphics#Đồ họa:|
+SubSettingModelType_System#Hệ thống:|
+SubSettingModelType_Interactive#Tương tác:|
+SubSettingModelType_Customized#Tùy chỉnh:|
+SubSettingModelType_Diagnostic#Chẩn đoán:|
+SubSettingModelType_Mod#MOD:|
+True#Có:|
+False#Không:|
+亮色#Sáng:|
+暗色#Tối:|
+目标目录#Thư mục đích:|
+设置目录#Đặt thư mục:|
+请先设置桌宠目标目录以启用工具功能#Hãy đặt thư mục VPet trước để dùng các tính năng của công cụ:|
+暂无存档或未选择存档#Không tìm thấy bản lưu hoặc chưa chọn bản lưu nào:|
+基础显示#Hiển thị cơ bản:|
+模组#MOD:|
+设置文件#Tệp cài đặt:|
+未保存#Chưa lưu:|
+没有设置或未选择设置#Không tìm thấy cài đặt hoặc chưa chọn cài đặt nào:|
+图像#Đồ họa:|
+定制#Tùy chỉnh:|
+无效的文件夹#Thư mục không hợp lệ:|
+错误#Lỗi:|
+导出翻译文本#Xuất văn bản dịch:|

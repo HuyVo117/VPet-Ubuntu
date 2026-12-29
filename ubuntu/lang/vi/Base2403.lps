@@ -1,0 +1,89 @@
+可加入#Có thể tham gia:|
+访客表#Bàn khách:|
+创建#Tạo:|
+已经有加入了一个访客表,无法再创建更多#Bạn đã tham gia một bàn khách, không thể tạo thêm.:|
+加入#Tham gia:|
+加入访客表#Tham gia bàn khách:|
+请输入访客表ID#Hãy nhập ID bàn khách.:|
+收到来自{0}的访客邀请,是否加入?#Nhận được lời mời vào bàn khách từ {0}, bạn có muốn tham gia không?:|
+{0}在摸{1}的头#{0} đang xoa đầu {1}.:|
+{0}花费${3}给{1}买了{2}#{0} đã tốn ${3} mua {2} cho {1}.:|
+{0}给{1}买了{2}#{0} đã mua {2} cho {1}.:|
+摸头#Xoa đầu:|
+摸身体#Chạm người:|
+捏脸#Véo má:|
+退出访客表#Rời bàn khách:|
+私聊#Trò chuyện riêng:|
+公聊#Trò chuyện chung:|
+大家#Mọi người:|
+{0}的{1}#{1} của {0}:|
+{0}在捏{1}的脸#{0} đang véo má {1}.:|
+{0} 悄悄地对你说: {1}#{0} nói thầm với bạn: {1}:|
+{0} 对 {2} 说: {1}#{0} nói với {2}: {1}:|
+{0} 对大家说: {1}#{0} nói với mọi người: {1}:|
+和{0}悄悄说#Nói thầm với {0}:|
+和{0}说#Trò chuyện với {0}:|
+给更好的{0}买#BetterBuy cho {0}:|
+{0}的访客表#Bàn khách của {0}:|
+访客表已被房主{0}关闭#Bàn khách đã bị chủ bàn {0} đóng:|
+确定要关闭访客表吗?#Bạn chắc chắn muốn đóng bàn khách?:|
+默认存档无法删除,请使用重新开始功能重新开始游戏#Không thể xóa bản lưu mặc định. Muốn chơi lại từ đầu, hãy dùng chức năng bắt đầu lại.:|
+当前多开已经加载,请先关闭改多开后重试#Bản lưu nhiều thú cưng này đang được tải. Hãy đóng nó rồi thử lại.:|
+删除前确认#Xác nhận trước khi xóa:|
+是否删除当前选择({0})的多开存档?#Xóa bản lưu nhiều thú cưng đang chọn "{0}"?:|
+开始工作#Bắt đầu làm việc:|
+开始学习#Bắt đầu học:|
+开始玩耍#Bắt đầu chơi:|
+复制全文#Sao chép toàn văn:|
+关闭#Đóng:|
+theme#Giao diện:|
+的访客表# - bàn khách:|
+主持人#Chủ bàn:|
+访客表ID#ID bàn:|
+访客列表#Danh sách khách:|
+消息日志#Nhật ký tin nhắn:|
+允许好友加入#Cho phép bạn bè tham gia:|
+选择说话对象#Chọn người muốn trò chuyện:|
+访客#Khách:|
+来自#Của:|
+重置位置#Đặt lại vị trí:|
+送客#Tiễn khách:|
+已成功连接到访客表#Đã kết nối thành công với bàn khách:|
+好友{0}已退出访客表#Bạn {0} đã rời bàn khách:|
+好友{0}已加入访客表#Bạn {0} đã vào bàn khách:|
+您以前遭遇过数据溢出, 已根据游戏时长自动添加进当前数值#Bạn từng gặp lỗi tràn dữ liệu, giá trị hiện tại đã được tự động bù theo thời gian chơi:|
+数据溢出恢复#Khôi phục sau tràn dữ liệu:|
+如果比较重要或需要反馈,请联系:\rB站: 虚拟桌宠模拟器 \r邮箱: service@exlb.net \rGithub: https://github.com/LorisYounger/VPet#Nếu lỗi nghiêm trọng hoặc cần phản hồi, hãy liên hệ:\rEmail: service@exlb.net\rGithub: https://github.com/LorisYounger/VPet:|
+工作面板#Bảng công việc:|
+获得效率#Hiệu suất:|
+饱腹消耗#Tiêu hao độ no:|
+口渴消耗#Tiêu hao độ khát:|
+心情消耗#Tiêu hao tâm trạng:|
+等级限制#Giới hạn cấp:|
+花费时间#Thời gian cần:|
+奖励倍率#Hệ số thưởng:|
+倍率调整#Điều chỉnh hệ số:|
+允许好友交互#Cho phép bạn bè tương tác:|
+详细内容信息#Chi tiết:|
+详细描述\reg:报错详细信息#Chi tiết\rVD: chi tiết lỗi:|
+是否上传当前游戏存档#Bạn có muốn tải lên bản lưu game hiện tại không?:|
+Alibaba PuHuiTi Regular#Alibaba PuHuiTi Regular:|
+HarmonyOS Sans#HarmonyOS Sans:|
+MiSans Regular#MiSans Regular:|
+OPPOSans R#OPPOSans R:|
+凤凰点阵体 12px#Phoenix 12px:|
+得意黑#DeYi Black:|
+原版默认#Mặc định gốc:|
+混色紫#Tím pha:|
+当前工作数据属性超模,已自动取消#Thuộc tính của công việc hiện tại vượt mức, đã tự động hủy:|
+{0}生病了,已自动退出访客表#{0} bị ốm và đã tự động rời bàn khách:|
+{0}生病了,无法创建或者加入访客表#{0} đang ốm, không thể tạo hoặc tham gia bàn khách:|
+{0}花费${3}给{4}的{1}买了{2}#{0} đã tốn ${3} mua {2} cho {1} của {4}.:|
+{0}给{3}的{1}买了{2}#{0} đã mua {2} cho {1} của {3}.:|
+已将当前选择 {0} 设为默认启动存档#Đã đặt {0} đang chọn làm bản lưu khởi động mặc định:|
+默认#Mặc định:|
+设置当前多开存档为默认启动项#Đặt bản lưu nhiều thú cưng hiện tại làm mục khởi động mặc định:|
+检测到游戏库中包含使命召唤,建议不要在运行COD时运行桌宠\n根据社区反馈, COD可能会误报桌宠为作弊软件#Phát hiện thư viện game có Call of Duty. Không nên chạy thú cưng trong lúc chơi COD\nTheo phản hồi cộng đồng, COD có thể nhận nhầm thú cưng là phần mềm gian lận:|
+好的#Đồng ý:|
+是#Có:|
+否#Không:|
