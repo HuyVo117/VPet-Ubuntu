@@ -1,5 +1,7 @@
 # VPet.MultiPlatform
 
+> **VPet cho Ubuntu:** bản này thêm hỗ trợ GNOME Wayland, tiếng Việt, plugin Chat AI và Nhắc nhở. Xem [ubuntu/README.md](./ubuntu/README.md).
+
 简体中文 | [English](./README_en.md)
 
 虚拟桌宠模拟器（VPet）的跨平台版本，基于 Avalonia 实现，支持 Windows、Linux 和 macOS。
