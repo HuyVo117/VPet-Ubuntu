@@ -32,6 +32,27 @@ Check(Reminders.Load(file) is { WaterMinutes: 7 } l && l.Alarms.Single() == new 
 File.WriteAllText(file, "{broken");
 Check(Reminders.Load(file).Alarms.Count == 0 && File.Exists(file + ".bad"), "broken file kept as .bad");
 
+// ---- music commands ----
+void Music(string text, string? expected)
+{
+    var c = MusicCommand.Parse(text);
+    var got = c == null ? null : c.Action + (c.Song != "" ? ":" + c.Song : "") + (c.Action == MusicAction.Volume ? ":" + c.Volume : "");
+    Check(got == expected, $"\"{text}\" -> {expected ?? "chat"}" + (got == expected ? "" : $", got {got ?? "chat"}"));
+}
+Music("Bật nhạc Sơn Tùng đi em!", "Play:nhạc sơn tùng");
+Music("MỞ BÀI LẠC TRÔI", "Play:lạc trôi");
+Music("cho anh nghe bài Nơi này có anh nhé", "Play:nơi này có anh");
+Music("mở cho anh bài hát tên là Diễm Xưa", "Play:diễm xưa");
+Music("bật nhạc", "Play");
+Music("bật nhạc lên đi", "Play");
+Music("thêm bài Hạ Trắng", "Add:hạ trắng");
+Music("tắt nhạc đi", "Stop"); Music("Dừng nhạc.", "Stop"); Music("tạm dừng nhạc", "Pause"); Music("tiếp tục nhé", "Resume");
+Music("chuyển bài khác đi", "Next"); Music("bài tiếp theo", "Next");
+Music("nhỏ lại một chút", "Quieter"); Music("nhỏ đi", "Quieter"); Music("cho nhạc to lên đi em", "Louder"); Music("tăng âm lượng lên", "Louder");
+Music("âm lượng năm mươi", "Volume:50"); Music("chỉnh âm lượng xuống 30%", "Volume:30"); Music("để âm lượng hai mươi lăm phần trăm", "Volume:25");
+Music("đang phát bài gì vậy em", "What"); Music("bài này là bài gì thế", "What");
+Music("hôm nay thời tiết thế nào", null); Music("em thích nghe nhạc không", null); Music("dừng lại đi", null); Music("giảm cân thế nào", null); Music("", null);
+
 // ---- chat ----
 Check(ChatClient.Endpoint("https://a.b/v1/", "k").ToString() == "https://a.b/v1/chat/completions", "endpoint added");
 Check(ChatClient.Endpoint("https://a.b/v1/chat/completions", "k").ToString() == "https://a.b/v1/chat/completions", "endpoint kept");
@@ -59,8 +80,20 @@ _ = Task.Run(async () =>
 });
 string Ok(string text) => JsonSerializer.Serialize(new { choices = new[] { new { message = new { content = text } } } });
 
+Check(MusicCommand.InReply("Dạ để em chỉnh nha.\n\nLỆNH: âm lượng 30\nXong!") == new MusicCommand(MusicAction.Volume, Volume: 30)
+    && MusicCommand.InReply("LỆNH: bật bài Mỹ Tâm") == new MusicCommand(MusicAction.Play, "mỹ tâm")
+    && MusicCommand.InReply("bật nhạc đi") == null && MusicCommand.InReply("LỆNH: xóa file") == null, "commands in AI answers");
+Check(MusicPlayer.SearchUrl("Đen & Vâu #1") == "https://music.youtube.com/search?q=%C4%90en%20%26%20V%C3%A2u%20%231#songs", "song search address");
+string Node(string kind, string state) => "{\"id\":1,\"info\":{\"state\":\"" + state + "\",\"props\":{\"media.class\":\"" + kind + "\"}}}";
+Check(VPet_Simulator.MutiPlatform.LinuxAudio.HasPlayingStream($"[{{\"id\":0}},{{\"info\":null}},{Node("Stream/Output/Audio", "running")}]")
+    && !VPet_Simulator.MutiPlatform.LinuxAudio.HasPlayingStream($"[{Node("Stream/Output/Audio", "idle")},{Node("Audio/Sink", "running")},{Node("Stream/Input/Audio", "running")}]"), "playing streams found");
+foreach (var (said, request) in new[] { ("em ơi tắt nhạc", "tắt nhạc"), ("nghe ời tắt nhạc", "tắt nhạc"), ("ơi tắt nhạc", "tắt nhạc"), ("trợ lý tắt nhạc", "tắt nhạc"), ("em ơi", ""),
+    ("mẹ ơi con về rồi", null), ("trời ơi nóng quá", null), ("em ơiii", null), ("hôm nay em ơi", null) })
+    Check(MusicCommand.AfterWakeWord(said) == request, "wake word: " + said);
+
 using (var chat = new ChatClient(dir))
 {
+    Check(chat.Config is { Url: "claude", Model: "haiku" }, "Claude Code is the default");
     chat.Config.Url = Prefix; chat.Config.Model = "m"; chat.Config.Key = "secret";
     chat.SaveConfig();
     if (!OperatingSystem.IsWindows())
@@ -90,6 +123,32 @@ using (var chat = new ChatClient(dir))
     Check(requests[^1].Body.GetProperty("messages").GetArrayLength() == 2, "forget clears history");
     server.Stop();
     Check((await Fails(() => chat.SendAsync("x", "Lolis"))).Contains("Không kết nối"), "connection error shown");
+}
+if (OperatingSystem.IsLinux())
+{
+    // A stand-in for Claude Code that keeps what it was given.
+    var bin = Directory.CreateDirectory(Path.Combine(dir, ".local/bin")).FullName;
+    void Claude(string output)
+    {
+        File.WriteAllText(Path.Combine(dir, "output"), output);
+        File.WriteAllText(Path.Combine(bin, "claude"), $"#!/bin/sh\nprintf '%s\\n' \"$@\" > '{dir}/args'\ncat > '{dir}/stdin'\ncat '{dir}/output'\n");
+        File.SetUnixFileMode(Path.Combine(bin, "claude"), UnixFileMode.UserRead | UnixFileMode.UserWrite | UnixFileMode.UserExecute);
+    }
+    Environment.SetEnvironmentVariable("HOME", dir);
+    using var chat = new ChatClient(dir);
+    chat.Config.Url = ChatConfig.Claude; chat.Config.Model = "haiku";
+    chat.Forget();
+    Claude("""{"is_error":false,"result":" Chào! "}""");
+    Check(await chat.SendAsync("$(touch x) 'một'", "Lolis") == "Chào!", "Claude Code answers");
+    var given = File.ReadAllText(Path.Combine(dir, "args"));
+    Check(given.Contains("--tools\n\n") && given.Contains("--safe-mode\n") && given.Contains("--model\nhaiku\n") && given.Contains("Lolis"), "Claude Code gets no tools");
+    Check(File.ReadAllText(Path.Combine(dir, "stdin")) == "$(touch x) 'một'", "the question goes to stdin unchanged");
+    await chat.SendAsync("hai", "Lolis");
+    Check(File.ReadAllText(Path.Combine(dir, "stdin")) is var asked && asked.Contains("Em: Chào!") && asked.EndsWith("hai"), "Claude Code gets the earlier conversation");
+    Claude("""{"is_error":true,"result":"limit reached"}""");
+    Check((await Fails(() => chat.SendAsync("ba", "Lolis"))).Contains("limit reached"), "Claude Code error shown");
+    Claude("not json");
+    Check((await Fails(() => chat.SendAsync("ba", "Lolis"))).Contains("Claude Code báo lỗi"), "unreadable Claude Code answer reported");
 }
 Directory.Delete(dir, true);
 Console.WriteLine("ALL OK");

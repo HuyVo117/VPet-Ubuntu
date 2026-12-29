@@ -12,6 +12,10 @@ fi
 
 # The game keeps its saves in its own folder, so nothing is ever deleted here.
 mkdir -p "$app" "$data/applications"
+# The game keeps new plugins off. One that comes with an update is turned on once; turning it off later is respected.
+if [ -e "$app/Setting.lps" ] && [ ! -e "$app/mod/HanhDong" ]; then
+    sed -i -E '/hanhdong:/!s/^(onmod|passmod):\|/&hanhdong:|/' "$app/Setting.lps"
+fi
 cp -r --remove-destination "$here/app/." "$app/"
 [ -e "$app/Setting.lps" ] || cp "$here/Setting.default.lps" "$app/Setting.lps"
 

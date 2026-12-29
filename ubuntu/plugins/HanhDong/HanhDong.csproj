@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- The shared plugin interface cannot tell whether the pet is idle, so this plugin needs the game itself. build.sh publishes it first. -->
+    <Reference Include="../../dist/app/VPet-Simulator.Core.*.dll;../../dist/app/Avalonia.Base.dll;../../dist/app/Avalonia.Controls.dll;../../dist/app/LinePutScript.dll" Private="false" />
+  </ItemGroup>
+</Project>

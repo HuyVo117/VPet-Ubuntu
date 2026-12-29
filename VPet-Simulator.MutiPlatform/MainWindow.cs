@@ -1042,9 +1042,11 @@ public partial class MainWindow
     /// </summary>
     /// 跨平台: Windows 版靠 NAudio 的 WASAPI 读默认输出设备的峰值, 别的平台没有对应物;
     /// 这里与 Windows 版"设备不支持"那条路径一样返回 -1, 音乐识别功能自然不触发
+    /// Linux: 由 PipeWire 判断是否有程序在播放声音
     public float AudioPlayingVolume()
     {
-        return -1;
+        // shortcut: playing or not, without the loudness, so the wilder dance above MusicMax never shows; read the peak when it is wanted.
+        return OperatingSystem.IsLinux() && LinuxAudio.IsPlaying() ? (float)(Set.MusicCatch + Set.MusicMax) / 2 : -1;
     }
 
     public void LoadPetHelper()

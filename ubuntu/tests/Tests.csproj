@@ -7,6 +7,9 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="../plugins/ChatAI/ChatClient.cs" />
+    <Compile Include="../../VPet-Simulator.MutiPlatform/Function/LinuxAudio.cs" />
+    <Compile Include="../plugins/ChatAI/MusicCommand.cs" />
+    <Compile Include="../plugins/ChatAI/MusicPlayer.cs" />
     <Compile Include="../plugins/NhacNho/Reminders.cs" />
   </ItemGroup>
 </Project>
